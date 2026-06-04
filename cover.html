@@ -1,0 +1,4615 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<title>auth: Go Coverage Report</title>
+		<style>
+			body {
+				background: black;
+				color: rgb(80, 80, 80);
+			}
+			body, pre, #legend span {
+				font-family: Menlo, monospace;
+				font-weight: bold;
+			}
+			#topbar {
+				background: black;
+				position: fixed;
+				top: 0; left: 0; right: 0;
+				height: 42px;
+				border-bottom: 1px solid rgb(80, 80, 80);
+			}
+			#content {
+				margin-top: 50px;
+			}
+			#nav, #legend {
+				float: left;
+				margin-left: 10px;
+			}
+			#legend {
+				margin-top: 12px;
+			}
+			#nav {
+				margin-top: 10px;
+			}
+			#legend span {
+				margin: 0 5px;
+			}
+			.cov0 { color: rgb(192, 0, 0) }
+.cov1 { color: rgb(128, 128, 128) }
+.cov2 { color: rgb(116, 140, 131) }
+.cov3 { color: rgb(104, 152, 134) }
+.cov4 { color: rgb(92, 164, 137) }
+.cov5 { color: rgb(80, 176, 140) }
+.cov6 { color: rgb(68, 188, 143) }
+.cov7 { color: rgb(56, 200, 146) }
+.cov8 { color: rgb(44, 212, 149) }
+.cov9 { color: rgb(32, 224, 152) }
+.cov10 { color: rgb(20, 236, 155) }
+
+		</style>
+	</head>
+	<body>
+		<div id="topbar">
+			<div id="nav">
+				<select id="files">
+				
+				<option value="file0">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/auth/auth.go (71.4%)</option>
+				
+				<option value="file1">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/api.go (0.0%)</option>
+				
+				<option value="file2">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/login.go (0.0%)</option>
+				
+				<option value="file3">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/metrics.go (0.0%)</option>
+				
+				<option value="file4">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/middleware/auth.go (0.0%)</option>
+				
+				<option value="file5">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/middleware/concurrency.go (0.0%)</option>
+				
+				<option value="file6">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/middleware/ip_rate.go (0.0%)</option>
+				
+				<option value="file7">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/middleware/metric.go (0.0%)</option>
+				
+				<option value="file8">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/middleware/rate.go (0.0%)</option>
+				
+				<option value="file9">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/ping.go (0.0%)</option>
+				
+				<option value="file10">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/search.go (0.0%)</option>
+				
+				<option value="file11">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/update.go (0.0%)</option>
+				
+				<option value="file12">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest/words.go (0.0%)</option>
+				
+				<option value="file13">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/search/search.go (77.8%)</option>
+				
+				<option value="file14">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/update/update.go (81.0%)</option>
+				
+				<option value="file15">github.com/exerayy/xkcd-comics-search/search-services/api/adapters/words/words.go (58.3%)</option>
+				
+				<option value="file16">github.com/exerayy/xkcd-comics-search/search-services/api/config/config.go (0.0%)</option>
+				
+				<option value="file17">github.com/exerayy/xkcd-comics-search/search-services/api/docs/docs.go (0.0%)</option>
+				
+				<option value="file18">github.com/exerayy/xkcd-comics-search/search-services/auth/adapters/db/storage.go (0.0%)</option>
+				
+				<option value="file19">github.com/exerayy/xkcd-comics-search/search-services/auth/adapters/grpc/server.go (100.0%)</option>
+				
+				<option value="file20">github.com/exerayy/xkcd-comics-search/search-services/auth/config/config.go (0.0%)</option>
+				
+				<option value="file21">github.com/exerayy/xkcd-comics-search/search-services/auth/core/mock.go (50.0%)</option>
+				
+				<option value="file22">github.com/exerayy/xkcd-comics-search/search-services/auth/core/service.go (86.1%)</option>
+				
+				<option value="file23">github.com/exerayy/xkcd-comics-search/search-services/auth/main.go (0.0%)</option>
+				
+				<option value="file24">github.com/exerayy/xkcd-comics-search/search-services/search/adapters/db/storage.go (0.0%)</option>
+				
+				<option value="file25">github.com/exerayy/xkcd-comics-search/search-services/search/adapters/event/subscriber.go (0.0%)</option>
+				
+				<option value="file26">github.com/exerayy/xkcd-comics-search/search-services/search/adapters/grpc/server.go (100.0%)</option>
+				
+				<option value="file27">github.com/exerayy/xkcd-comics-search/search-services/search/adapters/initiator/index.go (0.0%)</option>
+				
+				<option value="file28">github.com/exerayy/xkcd-comics-search/search-services/search/adapters/nats/subscriber.go (0.0%)</option>
+				
+				<option value="file29">github.com/exerayy/xkcd-comics-search/search-services/search/adapters/words/words.go (58.3%)</option>
+				
+				<option value="file30">github.com/exerayy/xkcd-comics-search/search-services/search/config/config.go (0.0%)</option>
+				
+				<option value="file31">github.com/exerayy/xkcd-comics-search/search-services/search/core/mock.go (67.3%)</option>
+				
+				<option value="file32">github.com/exerayy/xkcd-comics-search/search-services/search/core/service.go (98.6%)</option>
+				
+				<option value="file33">github.com/exerayy/xkcd-comics-search/search-services/update/adapters/db/migrations.go (0.0%)</option>
+				
+				<option value="file34">github.com/exerayy/xkcd-comics-search/search-services/update/adapters/db/storage.go (0.0%)</option>
+				
+				<option value="file35">github.com/exerayy/xkcd-comics-search/search-services/update/adapters/grpc/server.go (100.0%)</option>
+				
+				<option value="file36">github.com/exerayy/xkcd-comics-search/search-services/update/adapters/nats/publisher.go (0.0%)</option>
+				
+				<option value="file37">github.com/exerayy/xkcd-comics-search/search-services/update/adapters/words/words.go (58.3%)</option>
+				
+				<option value="file38">github.com/exerayy/xkcd-comics-search/search-services/update/adapters/xkcd/xkcd.go (95.0%)</option>
+				
+				<option value="file39">github.com/exerayy/xkcd-comics-search/search-services/update/config/config.go (0.0%)</option>
+				
+				<option value="file40">github.com/exerayy/xkcd-comics-search/search-services/update/core/mock.go (65.8%)</option>
+				
+				<option value="file41">github.com/exerayy/xkcd-comics-search/search-services/update/core/service.go (100.0%)</option>
+				
+				<option value="file42">github.com/exerayy/xkcd-comics-search/search-services/words/config/config.go (0.0%)</option>
+				
+				<option value="file43">github.com/exerayy/xkcd-comics-search/search-services/words/grpc/server.go (100.0%)</option>
+				
+				<option value="file44">github.com/exerayy/xkcd-comics-search/search-services/words/words/words.go (100.0%)</option>
+				
+				</select>
+			</div>
+			<div id="legend">
+				<span>not tracked</span>
+			
+				<span class="cov0">no coverage</span>
+				<span class="cov1">low coverage</span>
+				<span class="cov2">*</span>
+				<span class="cov3">*</span>
+				<span class="cov4">*</span>
+				<span class="cov5">*</span>
+				<span class="cov6">*</span>
+				<span class="cov7">*</span>
+				<span class="cov8">*</span>
+				<span class="cov9">*</span>
+				<span class="cov10">high coverage</span>
+			
+			</div>
+		</div>
+		<div id="content">
+		
+		<pre class="file" id="file0" style="display: none">package auth
+
+import (
+        "context"
+        "log/slog"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/credentials/insecure"
+        "google.golang.org/protobuf/types/known/emptypb"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+        authpb "github.com/exerayy/xkcd-comics-search/search-services/proto/auth"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client authpb.AuthServiceClient
+}
+
+func NewClient(address string, log *slog.Logger) (*Client, error) <span class="cov0" title="0">{
+        conn, err := grpc.NewClient(address, grpc.WithTransportCredentials(insecure.NewCredentials()))
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">return &amp;Client{
+                client: authpb.NewAuthServiceClient(conn),
+                log:    log,
+        }, nil</span>
+}
+
+func (c Client) Ping(ctx context.Context) error <span class="cov5" title="2">{
+        _, err := c.client.Ping(ctx, &amp;emptypb.Empty{})
+        return err
+}</span>
+
+func (c Client) Login(ctx context.Context, name, password string) (string, error) <span class="cov8" title="3">{
+        resp, err := c.client.Login(ctx, &amp;authpb.LoginRequest{
+                Name:     name,
+                Password: password,
+        })
+        if err != nil </span><span class="cov5" title="2">{
+                return "", err
+        }</span>
+        <span class="cov1" title="1">return resp.Token, nil</span>
+}
+
+func (c Client) Verify(ctx context.Context, token string, requiredRole core.Role) (core.Claims, error) <span class="cov10" title="4">{
+        resp, err := c.client.Verify(ctx, &amp;authpb.VerifyRequest{
+                Token:        token,
+                RequiredRole: string(requiredRole),
+        })
+        if err != nil </span><span class="cov5" title="2">{
+                return core.Claims{}, err
+        }</span>
+
+        <span class="cov5" title="2">return core.Claims{
+                Name: resp.UserName,
+                Role: resp.UserRole,
+        }, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file1" style="display: none">package rest
+
+import (
+        "encoding/json"
+        "log/slog"
+        "net/http"
+
+        "google.golang.org/grpc/codes"
+        "google.golang.org/grpc/status"
+)
+
+// Message общее сообщение-ответ
+type Message struct {
+        Status  string `json:"status"`
+        Message string `json:"message"`
+}
+
+func writeJSONFormatted(w http.ResponseWriter, log *slog.Logger, data interface{}) <span class="cov0" title="0">{
+        w.Header().Set("Content-Type", "application/json")
+
+        formattedJSON, err := json.MarshalIndent(data, "", "  ")
+        if err != nil </span><span class="cov0" title="0">{
+                log.Error("failed to marshal JSON", "error", err)
+                http.Error(w, "Internal Server Error", http.StatusInternalServerError)
+                return
+        }</span>
+
+        <span class="cov0" title="0">if _, err = w.Write(formattedJSON); err != nil </span><span class="cov0" title="0">{
+                log.Error("failed to write JSON response", "error", err)
+        }</span>
+}
+
+func writePlainText(w http.ResponseWriter, log *slog.Logger, text string) <span class="cov0" title="0">{
+        w.Header().Set("Content-Type", "text/plain")
+        if _, err := w.Write([]byte(text)); err != nil </span><span class="cov0" title="0">{
+                log.Error("failed to write text", "error", err)
+        }</span>
+}
+
+func GRPCErrorToHTTPStatus(err error) int <span class="cov0" title="0">{
+        if st, ok := status.FromError(err); ok </span><span class="cov0" title="0">{
+                switch st.Code() </span>{
+                case codes.InvalidArgument:<span class="cov0" title="0">
+                        return http.StatusBadRequest</span>
+                case codes.Unauthenticated:<span class="cov0" title="0">
+                        return http.StatusUnauthorized</span>
+                case codes.PermissionDenied:<span class="cov0" title="0">
+                        return http.StatusForbidden</span>
+                case codes.NotFound:<span class="cov0" title="0">
+                        return http.StatusNotFound</span>
+                case codes.Internal:<span class="cov0" title="0">
+                        return http.StatusInternalServerError</span>
+                case codes.Unavailable:<span class="cov0" title="0">
+                        return http.StatusServiceUnavailable</span>
+                default:<span class="cov0" title="0">
+                        return http.StatusInternalServerError</span>
+                }
+        }
+
+        <span class="cov0" title="0">return http.StatusInternalServerError</span>
+}
+</pre>
+		
+		<pre class="file" id="file2" style="display: none">package rest
+
+import (
+        "encoding/json"
+        "log/slog"
+        "net/http"
+
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+)
+
+// LoginRequest запрос на аутентификацию
+type LoginRequest struct {
+        Name     string `json:"name"`
+        Password string `json:"password"`
+}
+
+// NewLoginHandler создает обработчик для аутентификации пользователя
+// @Summary Аутентификация пользователя
+// @Description Проверяет учетные данные и выдает JWT токен для доступа к защищенным эндпоинтам
+// @Tags auth
+// @Accept json
+// @Produce plain
+// @Param request body LoginRequest true "Учетные данные пользователя"
+// @Success 200 {object} string "JWT токен для авторизации"
+// @Failure 400 {string} string "Invalid request body или отсутствуют name/password"
+// @Failure 401 {string} string "Invalid credentials - неверное имя пользователя или пароль"
+// @Router /api/login [post]
+func NewLoginHandler(log *slog.Logger, auth core.Authenticator) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                var req LoginRequest
+                if err := json.NewDecoder(r.Body).Decode(&amp;req); err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to decode login request", "error", err)
+                        http.Error(w, "Invalid request body", http.StatusBadRequest)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">if req.Name == "" || req.Password == "" </span><span class="cov0" title="0">{
+                        http.Error(w, "Name and password are required", http.StatusUnauthorized)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">token, err := auth.Login(r.Context(), req.Name, req.Password)
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Warn("login failed", "name", req.Name, "error", err)
+                        http.Error(w, err.Error(), GRPCErrorToHTTPStatus(err))
+                        return
+                }</span>
+
+                <span class="cov0" title="0">writePlainText(w, log, token)</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file3" style="display: none">package rest
+
+import (
+        "net/http"
+
+        "github.com/VictoriaMetrics/metrics"
+)
+
+func NewMetricsHandler() http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                metrics.WritePrometheus(w, false)
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file4" style="display: none">package middleware
+
+import (
+        "context"
+        "errors"
+        "fmt"
+        "net/http"
+        "strings"
+
+        "github.com/exerayy/xkcd-comics-search/search-services/api/adapters/rest"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+)
+
+type contextKey string
+
+const (
+        tokenPrefix            = "Token"
+        nameKey     contextKey = "name"
+        roleKey     contextKey = "role"
+)
+
+func Auth(next http.HandlerFunc, verifier core.TokenVerifier, requiredRole core.Role) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                token, err := validateAuthHeader(r.Header.Get("Authorization"))
+                if err != nil </span><span class="cov0" title="0">{
+                        http.Error(w, err.Error(), http.StatusUnauthorized)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">ctx := r.Context()
+                claims, err := verifier.Verify(ctx, token, requiredRole)
+                if err != nil </span><span class="cov0" title="0">{
+                        http.Error(w, err.Error(), rest.GRPCErrorToHTTPStatus(err))
+                        return
+                }</span>
+
+                <span class="cov0" title="0">ctx = context.WithValue(ctx, nameKey, claims.Name)
+                ctx = context.WithValue(ctx, roleKey, claims.Role)
+
+                next(w, r.WithContext(ctx))</span>
+        }
+}
+
+func validateAuthHeader(authHeader string) (string, error) <span class="cov0" title="0">{
+        if authHeader == "" </span><span class="cov0" title="0">{
+                return "", errors.New("authorization header required")
+        }</span>
+
+        <span class="cov0" title="0">parts := strings.SplitN(authHeader, " ", 2)
+        if len(parts) != 2 || !strings.EqualFold(parts[0], tokenPrefix) </span><span class="cov0" title="0">{
+                return "", fmt.Errorf("invalid Authorization header format. Expected: %s &lt;token&gt;", tokenPrefix)
+        }</span>
+
+        <span class="cov0" title="0">token := parts[1]
+        if token == "" </span><span class="cov0" title="0">{
+                return "", errors.New("token is required")
+        }</span>
+
+        <span class="cov0" title="0">return token, nil</span>
+}
+
+func GetNameFromContext(ctx context.Context) (string, bool) <span class="cov0" title="0">{
+        userID, ok := ctx.Value(nameKey).(string)
+        return userID, ok
+}</span>
+
+func GetRoleFromContext(ctx context.Context) (string, bool) <span class="cov0" title="0">{
+        role, ok := ctx.Value(roleKey).(string)
+        return role, ok
+}</span>
+</pre>
+		
+		<pre class="file" id="file5" style="display: none">package middleware
+
+import (
+        "net/http"
+)
+
+// Concurrency
+// limit должен быть больше 0
+func Concurrency(next http.HandlerFunc, limit int) http.HandlerFunc <span class="cov0" title="0">{
+        sem := make(chan struct{}, limit)
+
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                select </span>{
+                case sem &lt;- struct{}{}:<span class="cov0" title="0">
+                        defer func() </span><span class="cov0" title="0">{ &lt;-sem }</span>()
+                        <span class="cov0" title="0">next(w, r)</span>
+                default:<span class="cov0" title="0">
+                        http.Error(w, "Service temporarily unavailable: concurrency limit reached", http.StatusServiceUnavailable)</span>
+                }
+        }
+}
+</pre>
+		
+		<pre class="file" id="file6" style="display: none">package middleware
+
+import (
+        "net"
+        "net/http"
+        "sync"
+        "time"
+
+        "golang.org/x/time/rate"
+)
+
+const (
+        secondsPerMinute       = 60.0
+        defaultCleanupInterval = 5 * time.Minute
+        defaultTTL             = 1 * time.Hour
+)
+
+type IPRateLimiter struct {
+        visitors      map[string]*visitor
+        mu            sync.RWMutex
+        ratePerMinute int
+        burst         int
+}
+
+type visitor struct {
+        limiter  *rate.Limiter
+        lastSeen time.Time
+}
+
+func NewIPRateLimiter(ratePerMinute, burst int) *IPRateLimiter <span class="cov0" title="0">{
+        limiter := &amp;IPRateLimiter{
+                visitors:      make(map[string]*visitor),
+                ratePerMinute: ratePerMinute,
+                burst:         burst,
+        }
+
+        go limiter.cleanup()
+
+        return limiter
+}</span>
+
+func (l *IPRateLimiter) getVisitor(ip string) *rate.Limiter <span class="cov0" title="0">{
+        l.mu.Lock()
+        defer l.mu.Unlock()
+
+        v, exists := l.visitors[ip]
+        if !exists </span><span class="cov0" title="0">{
+                limiter := rate.NewLimiter(rate.Limit(float64(l.ratePerMinute)/secondsPerMinute), l.burst)
+                l.visitors[ip] = &amp;visitor{
+                        limiter:  limiter,
+                        lastSeen: time.Now(),
+                }
+                return limiter
+        }</span>
+
+        <span class="cov0" title="0">v.lastSeen = time.Now()
+        return v.limiter</span>
+}
+
+func (l *IPRateLimiter) cleanup() <span class="cov0" title="0">{
+        ticker := time.NewTicker(defaultCleanupInterval)
+        defer ticker.Stop()
+
+        for range ticker.C </span><span class="cov0" title="0">{
+                l.mu.Lock()
+                now := time.Now()
+                for ip, v := range l.visitors </span><span class="cov0" title="0">{
+                        if now.Sub(v.lastSeen) &gt; defaultTTL </span><span class="cov0" title="0">{
+                                delete(l.visitors, ip)
+                        }</span>
+                }
+                <span class="cov0" title="0">l.mu.Unlock()</span>
+        }
+}
+
+func (l *IPRateLimiter) Allow(ip string) bool <span class="cov0" title="0">{
+        return l.getVisitor(ip).Allow()
+}</span>
+
+func (l *IPRateLimiter) Middleware(next http.HandlerFunc) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                ip, err := getClientIP(r)
+                if err != nil </span><span class="cov0" title="0">{
+                        http.Error(w, "Invalid IP", http.StatusInternalServerError)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">if !l.Allow(ip) </span><span class="cov0" title="0">{
+                        http.Error(w, "Too many attempts. Please try again later.", http.StatusTooManyRequests)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">next(w, r)</span>
+        }
+}
+
+func getClientIP(r *http.Request) (string, error) <span class="cov0" title="0">{
+        ip, _, err := net.SplitHostPort(r.RemoteAddr)
+        if err != nil </span><span class="cov0" title="0">{
+                return "", err
+        }</span>
+        <span class="cov0" title="0">return ip, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file7" style="display: none">package middleware
+
+import (
+        "net/http"
+        "strconv"
+        "time"
+
+        "github.com/VictoriaMetrics/metrics"
+)
+
+type responseWriter struct {
+        http.ResponseWriter
+        code int
+}
+
+func (rw *responseWriter) WriteHeader(statusCode int) <span class="cov0" title="0">{
+        rw.code = statusCode
+        rw.ResponseWriter.WriteHeader(statusCode)
+}</span>
+
+func WithMetrics(next http.Handler) http.Handler <span class="cov0" title="0">{
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                start := time.Now()
+
+                rw := &amp;responseWriter{
+                        ResponseWriter: w,
+                        code:           http.StatusOK,
+                }
+
+                next.ServeHTTP(rw, r)
+
+                duration := time.Since(start).Seconds()
+
+                status := strconv.Itoa(rw.code)
+
+                metricName := `http_request_duration_seconds{status="` + status + `",url="` + r.URL.Path + `"}`
+
+                metrics.GetOrCreateHistogram(metricName).Update(duration)
+        }</span>)
+}
+</pre>
+		
+		<pre class="file" id="file8" style="display: none">package middleware
+
+import (
+        "context"
+        "errors"
+        "net/http"
+
+        "golang.org/x/time/rate"
+)
+
+const (
+        burstRatio = 10
+)
+
+// Rate
+// rps должен быть больше 0
+func Rate(next http.HandlerFunc, rps int) http.HandlerFunc <span class="cov0" title="0">{
+        burst := rps / burstRatio
+        if burst &lt; 1 </span><span class="cov0" title="0">{
+                burst = 1
+        }</span>
+        <span class="cov0" title="0">limiter := rate.NewLimiter(rate.Limit(rps), burst)
+
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                err := limiter.Wait(r.Context())
+                if err != nil </span><span class="cov0" title="0">{
+                        switch </span>{
+                        case errors.Is(err, context.Canceled):<span class="cov0" title="0">
+                                http.Error(w, "Client closed request", http.StatusServiceUnavailable)</span>
+                        case errors.Is(err, context.DeadlineExceeded):<span class="cov0" title="0">
+                                http.Error(w, "Rate limit wait timeout exceeded", http.StatusGatewayTimeout)</span>
+                        default:<span class="cov0" title="0">
+                                http.Error(w, "Rate limit exceeded", http.StatusServiceUnavailable)</span>
+                        }
+                        <span class="cov0" title="0">return</span>
+                }
+                <span class="cov0" title="0">next(w, r)</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file9" style="display: none">package rest
+
+import (
+        "log/slog"
+        "net/http"
+        "sync"
+
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+)
+
+const (
+        pingStatusOK          = "ok"
+        pingStatusUnavailable = "unavailable"
+)
+
+// PingResponse ответ с состоянием сервисов
+type PingResponse struct {
+        Replies map[string]string `json:"replies"`
+}
+
+// NewPingHandler создает обработчик для проверки состояния сервисов
+// @Summary Проверка состояния сервисов
+// @Description Проверяет доступность всех зависимых сервисов (words, update, search)
+// @Tags health
+// @Accept json
+// @Produce json
+// @Success 200 {object} PingResponse "Статус всех сервисов"
+// @Router /api/ping [get]
+func NewPingHandler(log *slog.Logger, pingers map[string]core.Pinger) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                ctx := r.Context()
+
+                replies := make(map[string]string, len(pingers))
+                mu := sync.Mutex{}
+                wg := sync.WaitGroup{}
+
+                for name, pinger := range pingers </span><span class="cov0" title="0">{
+                        wg.Go(func() </span><span class="cov0" title="0">{
+                                err := pinger.Ping(ctx)
+                                mu.Lock()
+                                defer mu.Unlock()
+                                if err != nil </span><span class="cov0" title="0">{
+                                        log.Debug("service ping failed", "service", name, "error", err)
+                                        replies[name] = pingStatusUnavailable
+                                }</span> else<span class="cov0" title="0"> {
+                                        replies[name] = pingStatusOK
+                                }</span>
+                        })
+                }
+                <span class="cov0" title="0">wg.Wait()
+
+                response := PingResponse{
+                        Replies: replies,
+                }
+
+                writeJSONFormatted(w, log, response)</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file10" style="display: none">package rest
+
+import (
+        "context"
+        "fmt"
+        "log/slog"
+        "net/http"
+        "strconv"
+
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+)
+
+const (
+        defaultSearchLimit = 10
+
+        // searchLimitAllValue - query значение limit для получения всех результатов из NewSearchHandler
+        searchLimitAllValue = "all"
+
+        // searchLimitAll - значение для limit при котором сервис Search вернет все результаты
+        searchLimitAll = -1
+)
+
+// Comics информация о комиксе
+type Comics struct {
+        ID  int64  `json:"id"`
+        URL string `json:"url"`
+}
+
+// SearchComicsResponse результаты поиска
+type SearchComicsResponse struct {
+        Comics []Comics `json:"comics"`
+        Total  int      `json:"total"`
+}
+
+func newSearchHandler(log *slog.Logger, comicsSearch func(ctx context.Context, phrase string, limit int64) ([]core.Comics, error)) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                phrase := r.URL.Query().Get("phrase")
+                if phrase == "" </span><span class="cov0" title="0">{
+                        log.Error("phrase is required")
+                        http.Error(w, "phrase is required", http.StatusBadRequest)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">intLimit, err := parseSearchLimit(log, r.URL.Query().Get("limit"))
+                if err != nil </span><span class="cov0" title="0">{
+                        http.Error(w, err.Error(), http.StatusBadRequest)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">comics, err := comicsSearch(r.Context(), phrase, intLimit)
+
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to search", "error", err)
+                        http.Error(w, err.Error(), http.StatusInternalServerError)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">jsonComics := make([]Comics, len(comics))
+                for i, comic := range comics </span><span class="cov0" title="0">{
+                        jsonComics[i] = Comics{
+                                ID:  comic.ID,
+                                URL: comic.URL,
+                        }
+                }</span>
+
+                <span class="cov0" title="0">writeJSONFormatted(w, log, SearchComicsResponse{
+                        Comics: jsonComics,
+                        Total:  len(jsonComics),
+                })</span>
+        }
+}
+
+func parseSearchLimit(log *slog.Logger, limit string) (int64, error) <span class="cov0" title="0">{
+        intLimit := defaultSearchLimit
+        var err error
+
+        switch </span>{
+        case limit == searchLimitAllValue:<span class="cov0" title="0">
+                intLimit = searchLimitAll</span>
+
+        case limit != "":<span class="cov0" title="0">
+                intLimit, err = strconv.Atoi(limit)
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to parse limit", "error", err, "limit", limit)
+                        return 0, err
+                }</span>
+
+                <span class="cov0" title="0">if intLimit &lt; 0 </span><span class="cov0" title="0">{
+                        log.Error("limit must not be &lt; 0", "limit", intLimit)
+                        return 0, fmt.Errorf("limit must not be &lt; 0")
+                }</span>
+        }
+
+        <span class="cov0" title="0">return int64(intLimit), nil</span>
+}
+
+// NewSearchHandler создает обработчик для поиска комиксов
+// @Summary Поиск комиксов
+// @Description Выполняет поиск комиксов по фразе с ограничением конкурентности запросов
+// @Tags search
+// @Accept json
+// @Produce json
+// @Param phrase query string true "Поисковая фраза" example("linux")
+// @Param limit query string false "Максимальное количество результатов. Используйте all, чтобы вернуть все подходящие результаты" default(10) example("all")
+// @Success 200 {object} SearchComicsResponse "Результаты поиска"
+// @Failure 400 {string} string "phrase is required or not valid limit"
+// @Failure 500 {string} string "Internal server error"
+// @Failure 503 {string} string "Service temporarily unavailable - превышен лимит конкурентности"
+// @Router /api/search [get]
+// NewSearchHandler создает обработчик для поиска комиксов.
+//
+// Параметры запроса:
+//   - phrase: (обязательный) поисковая фраза
+//   - limit: максимальное количество результатов. Используйте "all", чтобы вернуть все подходящие результаты.
+func NewSearchHandler(log *slog.Logger, searcher core.Searcher) http.HandlerFunc <span class="cov0" title="0">{
+        return newSearchHandler(log, searcher.Search)
+}</span>
+
+// NewSearchIndexHandler создает обработчик для индексированного поиска комиксов
+// @Summary Индексированный поиск комиксов
+// @Description Выполняет поиск комиксов по индексу с ограничением скорости запросов (rate limiting)
+// @Tags search
+// @Accept json
+// @Produce json
+// @Param phrase query string true "Поисковая фраза" example("linux")
+// @Param limit query string false "Максимальное количество результатов. Используйте all, чтобы вернуть все подходящие результаты" default(10) example("all")
+// @Success 200 {object} SearchComicsResponse "Результаты поиска"
+// @Failure 400 {string} string "phrase is required or not valid limit"
+// @Failure 500 {string} string "Internal server error"
+// @Router /api/isearch [get]
+// NewSearchIndexHandler создает обработчик для поиска комиксов по индексу.
+//
+// Параметры запроса:
+//   - phrase: (обязательный) поисковая фраза
+//   - limit: максимальное количество результатов. Используйте "all", чтобы вернуть все подходящие результаты.
+func NewSearchIndexHandler(log *slog.Logger, searcher core.Searcher) http.HandlerFunc <span class="cov0" title="0">{
+        return newSearchHandler(log, searcher.SearchIndex)
+}</span>
+</pre>
+		
+		<pre class="file" id="file11" style="display: none">package rest
+
+import (
+        "log/slog"
+        "net/http"
+
+        "google.golang.org/grpc/codes"
+        "google.golang.org/grpc/status"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+)
+
+// UpdateStatusResponse статус обновления
+type UpdateStatusResponse struct {
+        Status string `json:"status"`
+}
+
+// UpdateStatsResponse статистика базы данных
+type UpdateStatsResponse struct {
+        WordsTotal    int64 `json:"words_total"`
+        WordsUnique   int64 `json:"words_unique"`
+        ComicsFetched int64 `json:"comics_fetched"`
+        ComicsTotal   int64 `json:"comics_total"`
+}
+
+// NewUpdateHandler создает обработчик для запуска обновления базы данных
+// @Summary Запуск обновления базы данных
+// @Description Запускает процесс загрузки комиксов XKCD
+// @Tags database
+// @Accept json
+// @Produce json
+// @Security TokenAuth
+// @Success 200 {object} Message "Обновление успешно завершено"
+// @Success 202 {object} Message "Обновление уже выполняется"
+// @Failure 401 {string} string "Unauthorized - need valid token"
+// @Failure 500 {string} string "Internal server error"
+// @security TokenAuth
+// @Router /api/db/update [post]
+func NewUpdateHandler(log *slog.Logger, updater core.Updater) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                err := updater.Update(r.Context())
+                if err != nil </span><span class="cov0" title="0">{
+
+                        if st, ok := status.FromError(err); ok &amp;&amp; st.Code() == codes.AlreadyExists </span><span class="cov0" title="0">{
+                                w.WriteHeader(http.StatusAccepted)
+                                writeJSONFormatted(w, log, Message{
+                                        Status:  "accepted",
+                                        Message: "update is already running",
+                                })
+                                return
+                        }</span>
+
+                        <span class="cov0" title="0">log.Error("update failed", "error", err)
+                        http.Error(w, err.Error(), http.StatusInternalServerError)
+                        return</span>
+                }
+
+                <span class="cov0" title="0">writeJSONFormatted(w, log, Message{
+                        Status:  "success",
+                        Message: "update completed successfully",
+                })</span>
+        }
+}
+
+// NewUpdateStatsHandler создает обработчик для получения статистики базы данных
+// @Summary Статистика базы данных
+// @Description Возвращает статистику по загруженным комиксам и словам
+// @Tags database
+// @Accept json
+// @Produce json
+// @Security TokenAuth
+// @Success 200 {object} UpdateStatsResponse "Статистика базы данных"
+// @Failure 500 {string} string "Internal server error"
+// @Router /api/db/stats [get]
+func NewUpdateStatsHandler(log *slog.Logger, updater core.Updater) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                stats, err := updater.Stats(r.Context())
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to get stats", "error", err)
+                        http.Error(w, err.Error(), http.StatusInternalServerError)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">res := UpdateStatsResponse{
+                        WordsTotal:    stats.WordsTotal,
+                        WordsUnique:   stats.WordsUnique,
+                        ComicsFetched: stats.ComicsFetched,
+                        ComicsTotal:   stats.ComicsTotal,
+                }
+
+                writeJSONFormatted(w, log, res)</span>
+        }
+}
+
+// NewUpdateStatusHandler создает обработчик для получения статуса обновления
+// @Summary Статус обновления базы данных
+// @Description Возвращает текущий статус процесса обновления (idle, running)
+// @Tags database
+// @Accept json
+// @Produce json
+// @Security TokenAuth
+// @Success 200 {object} UpdateStatusResponse "Текущий статус обновления"
+// @Failure 500 {string} string "Internal server error"
+// @Router /api/db/status [get]
+func NewUpdateStatusHandler(log *slog.Logger, updater core.Updater) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                st, err := updater.Status(r.Context())
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to get status", "error", err)
+                        http.Error(w, err.Error(), http.StatusInternalServerError)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">res := UpdateStatusResponse{
+                        Status: string(st),
+                }
+
+                writeJSONFormatted(w, log, res)</span>
+        }
+}
+
+// NewDropHandler создает обработчик для удаления всех данных из БД
+// @Summary Удаление базы данных
+// @Description Удаляет все загруженные комиксы из базы данных
+// @Tags database
+// @Accept json
+// @Produce json
+// @Security TokenAuth
+// @Success 200 {object} Message "База данных успешно очищена"
+// @Failure 401 {string} string "Unauthorized - need valid token"
+// @Failure 500 {string} string "Internal server error"
+// @security TokenAuth
+// @Router /api/db [delete]
+func NewDropHandler(log *slog.Logger, updater core.Updater) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                err := updater.Drop(r.Context())
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to drop", "error", err)
+                        http.Error(w, err.Error(), http.StatusInternalServerError)
+                        return
+                }</span>
+
+                <span class="cov0" title="0">writeJSONFormatted(w, log, Message{
+                        Status:  "success",
+                        Message: "drop completed successfully",
+                })</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file12" style="display: none">package rest
+
+import (
+        "errors"
+        "log/slog"
+        "net/http"
+
+        "google.golang.org/grpc/codes"
+        "google.golang.org/grpc/status"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+)
+
+// WordsResponse ответ с нормализованными словами
+type WordsResponse struct {
+        Words []string `json:"words"`
+        Total int      `json:"total"`
+}
+
+// NewWordsHandler создает обработчик для нормализации фразы
+// @Summary Нормализация фразы
+// @Description Нормализует переданную фразу, разбивая её на слова и приводя к нормальной форме
+// @Tags words
+// @Accept json
+// @Produce json
+// @Param phrase query string true "Фраза для нормализации" example("hello world")
+// @Success 200 {object} WordsResponse "Успешная нормализация"
+// @Failure 400 {string} string "Invalid phrase или phrase too large"
+// @Failure 500 {string} string "Internal server error"
+// @Router /api/words [get]
+func NewWordsHandler(log *slog.Logger, normalizer core.Normalizer) http.HandlerFunc <span class="cov0" title="0">{
+        return func(w http.ResponseWriter, r *http.Request) </span><span class="cov0" title="0">{
+                phrase := r.URL.Query().Get("phrase")
+
+                words, err := normalizer.Norm(r.Context(), phrase)
+                if err != nil </span><span class="cov0" title="0">{
+                        log.Error("failed to normalize phrase", "error", err)
+
+                        if errors.Is(err, core.ErrBadArguments) </span><span class="cov0" title="0">{
+                                http.Error(w, "invalid phrase", http.StatusBadRequest)
+                                return
+                        }</span>
+
+                        <span class="cov0" title="0">if st, ok := status.FromError(err); ok &amp;&amp; st.Code() == codes.ResourceExhausted </span><span class="cov0" title="0">{
+                                http.Error(w, "phrase too large", http.StatusBadRequest)
+                                return
+                        }</span>
+
+                        <span class="cov0" title="0">http.Error(w, "internal server error", http.StatusInternalServerError)
+                        return</span>
+                }
+
+                <span class="cov0" title="0">response := WordsResponse{
+                        Words: words,
+                        Total: len(words),
+                }
+
+                writeJSONFormatted(w, log, response)</span>
+        }
+}
+</pre>
+		
+		<pre class="file" id="file13" style="display: none">package search
+
+import (
+        "context"
+        "log/slog"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/credentials/insecure"
+        "google.golang.org/protobuf/types/known/emptypb"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+        searchpb "github.com/exerayy/xkcd-comics-search/search-services/proto/search"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client searchpb.SearchClient
+}
+
+func NewClient(address string, log *slog.Logger) (*Client, error) <span class="cov0" title="0">{
+        conn, err := grpc.NewClient(address, grpc.WithTransportCredentials(insecure.NewCredentials()))
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">return &amp;Client{
+                client: searchpb.NewSearchClient(conn),
+                log:    log,
+        }, nil</span>
+}
+
+func (c Client) Ping(ctx context.Context) error <span class="cov5" title="2">{
+        _, err := c.client.Ping(ctx, &amp;emptypb.Empty{})
+        return err
+}</span>
+
+func (c Client) Search(ctx context.Context, phrase string, limit int64) ([]core.Comics, error) <span class="cov8" title="3">{
+        res, err := c.client.Search(ctx, &amp;searchpb.SearchRequest{Phrase: phrase, Limit: limit})
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov5" title="2">return convertSearchResponse(res), err</span>
+}
+
+func (c Client) SearchIndex(ctx context.Context, phrase string, limit int64) ([]core.Comics, error) <span class="cov8" title="3">{
+        res, err := c.client.ISearch(ctx, &amp;searchpb.SearchRequest{Phrase: phrase, Limit: limit})
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov5" title="2">return convertSearchResponse(res), err</span>
+}
+
+func convertSearchResponse(res *searchpb.SearchResponse) []core.Comics <span class="cov10" title="4">{
+        comics := make([]core.Comics, len(res.Comics))
+        for i, comic := range res.Comics </span><span class="cov8" title="3">{
+                comics[i] = core.Comics{
+                        ID:  comic.Id,
+                        URL: comic.ImgUrl,
+                }
+        }</span>
+
+        <span class="cov10" title="4">return comics</span>
+}
+</pre>
+		
+		<pre class="file" id="file14" style="display: none">package update
+
+import (
+        "context"
+        "log/slog"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/credentials/insecure"
+        "google.golang.org/protobuf/types/known/emptypb"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+        updatepb "github.com/exerayy/xkcd-comics-search/search-services/proto/update"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client updatepb.UpdateClient
+}
+
+func NewClient(address string, log *slog.Logger) (*Client, error) <span class="cov0" title="0">{
+        conn, err := grpc.NewClient(address, grpc.WithTransportCredentials(insecure.NewCredentials()))
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">return &amp;Client{
+                client: updatepb.NewUpdateClient(conn),
+                log:    log,
+        }, nil</span>
+}
+
+func (c Client) Ping(ctx context.Context) error <span class="cov5" title="2">{
+        _, err := c.client.Ping(ctx, &amp;emptypb.Empty{})
+        return err
+}</span>
+
+func (c Client) Status(ctx context.Context) (core.UpdateStatus, error) <span class="cov10" title="4">{
+        status, err := c.client.Status(ctx, &amp;emptypb.Empty{})
+        if err != nil </span><span class="cov1" title="1">{
+                return core.StatusUpdateUnknown, err
+        }</span>
+        <span class="cov8" title="3">switch status.Status </span>{
+        case updatepb.Status_STATUS_IDLE:<span class="cov1" title="1">
+                return core.StatusUpdateIdle, nil</span>
+        case updatepb.Status_STATUS_RUNNING:<span class="cov1" title="1">
+                return core.StatusUpdateRunning, nil</span>
+        default:<span class="cov1" title="1">
+                return core.StatusUpdateUnknown, nil</span>
+        }
+}
+
+func (c Client) Stats(ctx context.Context) (core.UpdateStats, error) <span class="cov5" title="2">{
+        stats, err := c.client.Stats(ctx, &amp;emptypb.Empty{})
+        if err != nil </span><span class="cov1" title="1">{
+                return core.UpdateStats{}, err
+        }</span>
+
+        <span class="cov1" title="1">return core.UpdateStats{
+                WordsTotal:    stats.WordsTotal,
+                WordsUnique:   stats.WordsUnique,
+                ComicsFetched: stats.ComicsFetched,
+                ComicsTotal:   stats.ComicsTotal,
+        }, nil</span>
+}
+
+func (c Client) Update(ctx context.Context) error <span class="cov5" title="2">{
+        _, err := c.client.Update(ctx, &amp;emptypb.Empty{})
+        return err
+}</span>
+
+func (c Client) Drop(ctx context.Context) error <span class="cov5" title="2">{
+        _, err := c.client.Drop(ctx, &amp;emptypb.Empty{})
+        return err
+}</span>
+</pre>
+		
+		<pre class="file" id="file15" style="display: none">package words
+
+import (
+        "context"
+        "log/slog"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/credentials/insecure"
+        "google.golang.org/protobuf/types/known/emptypb"
+        "github.com/exerayy/xkcd-comics-search/search-services/api/core"
+        wordspb "github.com/exerayy/xkcd-comics-search/search-services/proto/words"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client wordspb.WordsClient
+}
+
+func NewClient(address string, log *slog.Logger) (*Client, error) <span class="cov0" title="0">{
+        conn, err := grpc.NewClient(address, grpc.WithTransportCredentials(insecure.NewCredentials()))
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">return &amp;Client{
+                client: wordspb.NewWordsClient(conn),
+                log:    log,
+        }, nil</span>
+}
+
+func (c Client) Norm(ctx context.Context, phrase string) ([]string, error) <span class="cov10" title="2">{
+        if phrase == "" </span><span class="cov1" title="1">{
+                return nil, core.ErrBadArguments
+        }</span>
+
+        <span class="cov1" title="1">resp, err := c.client.Norm(ctx, &amp;wordspb.WordsRequest{Phrase: phrase})
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov1" title="1">return resp.Words, nil</span>
+}
+
+func (c Client) Ping(ctx context.Context) error <span class="cov1" title="1">{
+        _, err := c.client.Ping(ctx, &amp;emptypb.Empty{})
+        return err
+}</span>
+</pre>
+		
+		<pre class="file" id="file16" style="display: none">package config
+
+import (
+        "log"
+        "time"
+
+        "github.com/ilyakaznacheev/cleanenv"
+)
+
+type HTTPConfig struct {
+        Address string        `yaml:"address" env:"API_ADDRESS" env-default:"localhost:28080"`
+        Timeout time.Duration `yaml:"timeout" env:"API_TIMEOUT" env-default:"5s"`
+}
+
+type Config struct {
+        LogLevel          string     `yaml:"log_level" env:"LOG_LEVEL" env-default:"DEBUG"`
+        SearchConcurrency int        `yaml:"search_concurrency" env:"SEARCH_CONCURRENCY" env-default:"10"`
+        SearchRate        int        `yaml:"search_rate" env:"SEARCH_RATE" env-default:"100"`
+        HTTPConfig        HTTPConfig `yaml:"api_server"`
+        WordsAddress      string     `yaml:"words_address" env:"WORDS_ADDRESS" env-default:"words:28081"`
+        UpdateAddress     string     `yaml:"update_address" env:"UPDATE_ADDRESS" env-default:"update:28082"`
+        SearchAddress     string     `yaml:"search_address" env:"SEARCH_ADDRESS" env-default:"search:28083"`
+        AuthAddress       string     `yaml:"auth_address" env:"AUTH_ADDRESS" env-default:"auth:28084"`
+}
+
+func MustLoad(configPath string) Config <span class="cov0" title="0">{
+        var cfg Config
+
+        if configPath != "" </span><span class="cov0" title="0">{
+                if err := cleanenv.ReadConfig(configPath, &amp;cfg); err != nil </span><span class="cov0" title="0">{
+                        log.Fatalf("cannot read config %q: %s", configPath, err)
+                }</span>
+                <span class="cov0" title="0">return cfg</span>
+        }
+
+        <span class="cov0" title="0">if err := cleanenv.ReadEnv(&amp;cfg); err != nil </span><span class="cov0" title="0">{
+                log.Fatalf("error reading environment variables: %v", err)
+        }</span>
+        <span class="cov0" title="0">return cfg</span>
+}
+</pre>
+		
+		<pre class="file" id="file17" style="display: none">// Package docs Code generated by swaggo/swag. DO NOT EDIT
+package docs
+
+import "github.com/swaggo/swag"
+
+const docTemplate = `{
+    "schemes": {{ marshal .Schemes }},
+    "swagger": "2.0",
+    "info": {
+        "description": "{{escape .Description}}",
+        "title": "{{.Title}}",
+        "contact": {},
+        "version": "{{.Version}}"
+    },
+    "host": "{{.Host}}",
+    "basePath": "{{.BasePath}}",
+    "paths": {
+        "/api/db": {
+            "delete": {
+                "security": [
+                    {
+                        "TokenAuth": []
+                    },
+                    {
+                        "TokenAuth": []
+                    }
+                ],
+                "description": "Удаляет все загруженные комиксы из базы данных",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "database"
+                ],
+                "summary": "Удаление базы данных",
+                "responses": {
+                    "200": {
+                        "description": "База данных успешно очищена",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.Message"
+                        }
+                    },
+                    "401": {
+                        "description": "Unauthorized - need valid token",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/db/stats": {
+            "get": {
+                "security": [
+                    {
+                        "TokenAuth": []
+                    }
+                ],
+                "description": "Возвращает статистику по загруженным комиксам и словам",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "database"
+                ],
+                "summary": "Статистика базы данных",
+                "responses": {
+                    "200": {
+                        "description": "Статистика базы данных",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.UpdateStatsResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/db/status": {
+            "get": {
+                "security": [
+                    {
+                        "TokenAuth": []
+                    }
+                ],
+                "description": "Возвращает текущий статус процесса обновления (idle, running)",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "database"
+                ],
+                "summary": "Статус обновления базы данных",
+                "responses": {
+                    "200": {
+                        "description": "Текущий статус обновления",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.UpdateStatusResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/db/update": {
+            "post": {
+                "security": [
+                    {
+                        "TokenAuth": []
+                    },
+                    {
+                        "TokenAuth": []
+                    }
+                ],
+                "description": "Запускает процесс загрузки комиксов XKCD",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "database"
+                ],
+                "summary": "Запуск обновления базы данных",
+                "responses": {
+                    "200": {
+                        "description": "Обновление успешно завершено",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.Message"
+                        }
+                    },
+                    "202": {
+                        "description": "Обновление уже выполняется",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.Message"
+                        }
+                    },
+                    "401": {
+                        "description": "Unauthorized - need valid token",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/isearch": {
+            "get": {
+                "description": "Выполняет поиск комиксов по индексу с ограничением скорости запросов (rate limiting)",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "search"
+                ],
+                "summary": "Индексированный поиск комиксов",
+                "parameters": [
+                    {
+                        "type": "string",
+                        "example": "\"linux\"",
+                        "description": "Поисковая фраза",
+                        "name": "phrase",
+                        "in": "query",
+                        "required": true
+                    },
+                    {
+                        "type": "string",
+                        "default": "10",
+                        "example": "\"all\"",
+                        "description": "Максимальное количество результатов. Используйте all, чтобы вернуть все подходящие результаты",
+                        "name": "limit",
+                        "in": "query"
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Результаты поиска",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.SearchComicsResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "phrase is required or not valid limit",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/login": {
+            "post": {
+                "description": "Проверяет учетные данные и выдает JWT токен для доступа к защищенным эндпоинтам",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "text/plain"
+                ],
+                "tags": [
+                    "auth"
+                ],
+                "summary": "Аутентификация пользователя",
+                "parameters": [
+                    {
+                        "description": "Учетные данные пользователя",
+                        "name": "request",
+                        "in": "body",
+                        "required": true,
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.LoginRequest"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "JWT токен для авторизации",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "400": {
+                        "description": "Invalid request body или отсутствуют name/password",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "401": {
+                        "description": "Invalid credentials - неверное имя пользователя или пароль",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/ping": {
+            "get": {
+                "description": "Проверяет доступность всех зависимых сервисов (words, update, search)",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "health"
+                ],
+                "summary": "Проверка состояния сервисов",
+                "responses": {
+                    "200": {
+                        "description": "Статус всех сервисов",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.PingResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/search": {
+            "get": {
+                "description": "Выполняет поиск комиксов по фразе с ограничением конкурентности запросов",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "search"
+                ],
+                "summary": "Поиск комиксов",
+                "parameters": [
+                    {
+                        "type": "string",
+                        "example": "\"linux\"",
+                        "description": "Поисковая фраза",
+                        "name": "phrase",
+                        "in": "query",
+                        "required": true
+                    },
+                    {
+                        "type": "string",
+                        "default": "10",
+                        "example": "\"all\"",
+                        "description": "Максимальное количество результатов. Используйте all, чтобы вернуть все подходящие результаты",
+                        "name": "limit",
+                        "in": "query"
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Результаты поиска",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.SearchComicsResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "phrase is required or not valid limit",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "503": {
+                        "description": "Service temporarily unavailable - превышен лимит конкурентности",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        },
+        "/api/words": {
+            "get": {
+                "description": "Нормализует переданную фразу, разбивая её на слова и приводя к нормальной форме",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "words"
+                ],
+                "summary": "Нормализация фразы",
+                "parameters": [
+                    {
+                        "type": "string",
+                        "example": "\"hello world\"",
+                        "description": "Фраза для нормализации",
+                        "name": "phrase",
+                        "in": "query",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Успешная нормализация",
+                        "schema": {
+                            "$ref": "#/definitions/api_adapters_rest.WordsResponse"
+                        }
+                    },
+                    "400": {
+                        "description": "Invalid phrase или phrase too large",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    "500": {
+                        "description": "Internal server error",
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "api_adapters_rest.Comics": {
+            "type": "object",
+            "properties": {
+                "id": {
+                    "type": "integer"
+                },
+                "url": {
+                    "type": "string"
+                }
+            }
+        },
+        "api_adapters_rest.LoginRequest": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string"
+                },
+                "password": {
+                    "type": "string"
+                }
+            }
+        },
+        "api_adapters_rest.Message": {
+            "type": "object",
+            "properties": {
+                "message": {
+                    "type": "string"
+                },
+                "status": {
+                    "type": "string"
+                }
+            }
+        },
+        "api_adapters_rest.PingResponse": {
+            "type": "object",
+            "properties": {
+                "replies": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "api_adapters_rest.SearchComicsResponse": {
+            "type": "object",
+            "properties": {
+                "comics": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/api_adapters_rest.Comics"
+                    }
+                },
+                "total": {
+                    "type": "integer"
+                }
+            }
+        },
+        "api_adapters_rest.UpdateStatsResponse": {
+            "type": "object",
+            "properties": {
+                "comics_fetched": {
+                    "type": "integer"
+                },
+                "comics_total": {
+                    "type": "integer"
+                },
+                "words_total": {
+                    "type": "integer"
+                },
+                "words_unique": {
+                    "type": "integer"
+                }
+            }
+        },
+        "api_adapters_rest.UpdateStatusResponse": {
+            "type": "object",
+            "properties": {
+                "status": {
+                    "type": "string"
+                }
+            }
+        },
+        "api_adapters_rest.WordsResponse": {
+            "type": "object",
+            "properties": {
+                "total": {
+                    "type": "integer"
+                },
+                "words": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    },
+    "securityDefinitions": {
+        "TokenAuth": {
+            "description": "Введите токен в формате: \"Token {ваш_токен}\"",
+            "type": "apiKey",
+            "name": "Authorization",
+            "in": "header"
+        }
+    }
+}`
+
+// SwaggerInfo holds exported Swagger Info so clients can modify it
+var SwaggerInfo = &amp;swag.Spec{
+        Version:          "1.0",
+        Host:             "localhost:28080",
+        BasePath:         "/",
+        Schemes:          []string{},
+        Title:            "XKCD Comics API",
+        Description:      "API для работы с комиксами XKCD",
+        InfoInstanceName: "swagger",
+        SwaggerTemplate:  docTemplate,
+        LeftDelim:        "{{",
+        RightDelim:       "}}",
+}
+
+func init() <span class="cov0" title="0">{
+        swag.Register(SwaggerInfo.InstanceName(), SwaggerInfo)
+}</span>
+</pre>
+		
+		<pre class="file" id="file18" style="display: none">package db
+
+import (
+        "context"
+        "database/sql"
+        "errors"
+        "fmt"
+        "log/slog"
+
+        _ "github.com/jackc/pgx/v5/stdlib"
+        "github.com/jmoiron/sqlx"
+        "github.com/exerayy/xkcd-comics-search/search-services/auth/core"
+)
+
+type DB struct {
+        log  *slog.Logger
+        conn *sqlx.DB
+}
+
+type UserDB struct {
+        Name           string `db:"name"`
+        HashedPassword string `db:"hashed_password"`
+        Role           string `db:"role"`
+}
+
+func New(log *slog.Logger, address string) (*DB, error) <span class="cov0" title="0">{
+        db, err := sqlx.Connect("pgx", address)
+        if err != nil </span><span class="cov0" title="0">{
+                log.Error("connection problem", "address", address, "error", err)
+                return nil, err
+        }</span>
+
+        <span class="cov0" title="0">return &amp;DB{
+                log:  log,
+                conn: db,
+        }, nil</span>
+}
+
+func (db *DB) Close() <span class="cov0" title="0">{
+        err := db.conn.Close()
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to close connection", "error", err)
+        }</span>
+}
+
+func (db *DB) GetUser(ctx context.Context, name string) (core.UserDB, bool, error) <span class="cov0" title="0">{
+        query := `
+                SELECT name, hashed_password, role 
+                FROM users 
+                WHERE name = $1
+        `
+
+        var user UserDB
+        err := db.conn.GetContext(ctx, &amp;user, query, name)
+        if err != nil </span><span class="cov0" title="0">{
+                if errors.Is(err, sql.ErrNoRows) </span><span class="cov0" title="0">{
+                        return core.UserDB{}, false, nil
+                }</span>
+                <span class="cov0" title="0">db.log.Error("failed to get user", "name", name, "error", err)
+                return core.UserDB{}, false, fmt.Errorf("database error: %w", err)</span>
+        }
+
+        <span class="cov0" title="0">return core.UserDB{
+                Name:           user.Name,
+                HashedPassword: user.HashedPassword,
+                Role:           user.Role,
+        }, true, nil</span>
+}
+
+func (db *DB) CreateUser(ctx context.Context, user core.UserDB) error <span class="cov0" title="0">{
+        query := `
+                INSERT INTO users (name, hashed_password, role)
+                VALUES ($1, $2, $3)
+        `
+
+        _, err := db.conn.ExecContext(ctx, query, user.Name, user.HashedPassword, user.Role)
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to create user", "name", user.Name, "error", err)
+                return fmt.Errorf("failed to create user: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file19" style="display: none">package grpc
+
+import (
+        "context"
+        "errors"
+
+        "google.golang.org/grpc/codes"
+        "google.golang.org/grpc/status"
+        "google.golang.org/protobuf/types/known/emptypb"
+        "github.com/exerayy/xkcd-comics-search/search-services/auth/core"
+        authpb "github.com/exerayy/xkcd-comics-search/search-services/proto/auth"
+)
+
+func NewServer(service core.Auth) *Server <span class="cov10" title="15">{
+        return &amp;Server{service: service}
+}</span>
+
+type Server struct {
+        authpb.UnimplementedAuthServiceServer
+        service core.Auth
+}
+
+func (s *Server) Ping(_ context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) <span class="cov1" title="1">{
+        return &amp;emptypb.Empty{}, nil
+}</span>
+
+func (s *Server) Login(ctx context.Context, req *authpb.LoginRequest) (*authpb.LoginResponse, error) <span class="cov6" title="6">{
+        if req.GetName() == "" </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.InvalidArgument, "name is required")
+        }</span>
+        <span class="cov6" title="5">if req.GetPassword() == "" </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.InvalidArgument, "password is required")
+        }</span>
+
+        <span class="cov5" title="4">token, err := s.service.Login(ctx, req.GetName(), req.GetPassword())
+        if err != nil </span><span class="cov4" title="3">{
+                switch </span>{
+                case errors.Is(err, core.ErrInvalidCredentials):<span class="cov1" title="1">
+                        return nil, status.Error(codes.Unauthenticated, core.ErrInvalidCredentials.Error())</span>
+                case errors.Is(err, core.ErrUserNotFound):<span class="cov1" title="1">
+                        return nil, status.Error(codes.Unauthenticated, core.ErrInvalidCredentials.Error())</span> // Не раскрываем детали, передаем "invalid credentials"
+                default:<span class="cov1" title="1">
+                        return nil, status.Errorf(codes.Internal, "internal error: %v", err)</span>
+                }
+        }
+
+        <span class="cov1" title="1">return &amp;authpb.LoginResponse{
+                Token: token,
+        }, nil</span>
+}
+
+func (s *Server) Verify(ctx context.Context, req *authpb.VerifyRequest) (*authpb.VerifyResponse, error) <span class="cov7" title="7">{
+        if req.GetToken() == "" </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.InvalidArgument, "token is required")
+        }</span>
+        <span class="cov6" title="6">if req.GetRequiredRole() == "" </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.InvalidArgument, "required_role is required")
+        }</span>
+
+        <span class="cov6" title="5">claims, err := s.service.Verify(ctx, req.GetToken(), req.GetRequiredRole())
+        if err != nil </span><span class="cov5" title="4">{
+                switch </span>{
+                case errors.Is(err, core.ErrInvalidToken):<span class="cov1" title="1">
+                        return nil, status.Error(codes.Unauthenticated, core.ErrInvalidToken.Error())</span>
+                case errors.Is(err, core.ErrTokenExpired):<span class="cov1" title="1">
+                        return nil, status.Error(codes.Unauthenticated, core.ErrTokenExpired.Error())</span>
+                case errors.Is(err, core.ErrInsufficientPrivileges):<span class="cov1" title="1">
+                        return nil, status.Error(codes.PermissionDenied, core.ErrInsufficientPrivileges.Error())</span>
+                default:<span class="cov1" title="1">
+                        return nil, status.Errorf(codes.Internal, "internal error: %v", err)</span>
+                }
+        }
+
+        <span class="cov1" title="1">role, _ := claims.GetSubject() //nolint:errcheck
+
+        return &amp;authpb.VerifyResponse{
+                UserName: claims.Name,
+                UserRole: role,
+        }, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file20" style="display: none">package config
+
+import (
+        "log"
+        "time"
+
+        "github.com/ilyakaznacheev/cleanenv"
+)
+
+type Config struct {
+        LogLevel  string        `yaml:"log_level" env:"LOG_LEVEL" env-default:"DEBUG"`
+        Address   string        `yaml:"auth_address" env:"AUTH_ADDRESS" env-default:":28084"`
+        DBAddress string        `yaml:"db_address" env:"DB_ADDRESS" env-default:"postgres://postgres:password@postgres:5432/postgres"`
+        TokenTTL  time.Duration `yaml:"token_ttl" env:"TOKEN_TTL" env-default:"2m"`
+        Admin     AdminConfig   `yaml:"admin"`
+        JWT       JWTConfig     `yaml:"jwt"`
+}
+
+type AdminConfig struct {
+        Username string `yaml:"admin_user" env:"ADMIN_USER" env-default:"admin"`
+        Password string `yaml:"admin_password" env:"ADMIN_PASSWORD"`
+}
+
+type JWTConfig struct {
+        SecretKey string `yaml:"jwt_secret_key" env:"JWT_SECRET_KEY"`
+        Issuer    string `yaml:"jwt_issuer" env:"JWT_ISSUER" env-default:"yadro-course-api"`
+}
+
+func MustLoad(configPath string) Config <span class="cov0" title="0">{
+        var cfg Config
+
+        if configPath != "" </span><span class="cov0" title="0">{
+                if err := cleanenv.ReadConfig(configPath, &amp;cfg); err != nil </span><span class="cov0" title="0">{
+                        log.Printf("cannot read config %q: %s", configPath, err)
+                }</span>
+                <span class="cov0" title="0">return cfg</span>
+        }
+
+        <span class="cov0" title="0">if err := cleanenv.ReadEnv(&amp;cfg); err != nil </span><span class="cov0" title="0">{
+                log.Fatalf("error reading environment variables: %v", err)
+        }</span>
+
+        <span class="cov0" title="0">return cfg</span>
+}
+</pre>
+		
+		<pre class="file" id="file21" style="display: none">// Code generated by MockGen. DO NOT EDIT.
+// Source: github.com/exerayy/xkcd-comics-search/search-services/auth/core (interfaces: DB,Auth)
+
+// Package core is a generated GoMock package.
+package core
+
+import (
+        context "context"
+        reflect "reflect"
+
+        gomock "github.com/golang/mock/gomock"
+)
+
+// MockDB is a mock of DB interface.
+type MockDB struct {
+        ctrl     *gomock.Controller
+        recorder *MockDBMockRecorder
+}
+
+// MockDBMockRecorder is the mock recorder for MockDB.
+type MockDBMockRecorder struct {
+        mock *MockDB
+}
+
+// NewMockDB creates a new mock instance.
+func NewMockDB(ctrl *gomock.Controller) *MockDB <span class="cov10" title="24">{
+        mock := &amp;MockDB{ctrl: ctrl}
+        mock.recorder = &amp;MockDBMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockDB) EXPECT() *MockDBMockRecorder <span class="cov8" title="16">{
+        return m.recorder
+}</span>
+
+// CreateUser mocks base method.
+func (m *MockDB) CreateUser(arg0 context.Context, arg1 UserDB) error <span class="cov4" title="4">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "CreateUser", arg0, arg1)
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// CreateUser indicates an expected call of CreateUser.
+func (mr *MockDBMockRecorder) CreateUser(arg0, arg1 interface{}) *gomock.Call <span class="cov4" title="4">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "CreateUser", reflect.TypeOf((*MockDB)(nil).CreateUser), arg0, arg1)
+}</span>
+
+// GetUser mocks base method.
+func (m *MockDB) GetUser(arg0 context.Context, arg1 string) (UserDB, bool, error) <span class="cov8" title="12">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "GetUser", arg0, arg1)
+        ret0, _ := ret[0].(UserDB)
+        ret1, _ := ret[1].(bool)
+        ret2, _ := ret[2].(error)
+        return ret0, ret1, ret2
+}</span>
+
+// GetUser indicates an expected call of GetUser.
+func (mr *MockDBMockRecorder) GetUser(arg0, arg1 interface{}) *gomock.Call <span class="cov8" title="12">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "GetUser", reflect.TypeOf((*MockDB)(nil).GetUser), arg0, arg1)
+}</span>
+
+// MockAuth is a mock of Auth interface.
+type MockAuth struct {
+        ctrl     *gomock.Controller
+        recorder *MockAuthMockRecorder
+}
+
+// MockAuthMockRecorder is the mock recorder for MockAuth.
+type MockAuthMockRecorder struct {
+        mock *MockAuth
+}
+
+// NewMockAuth creates a new mock instance.
+func NewMockAuth(ctrl *gomock.Controller) *MockAuth <span class="cov0" title="0">{
+        mock := &amp;MockAuth{ctrl: ctrl}
+        mock.recorder = &amp;MockAuthMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockAuth) EXPECT() *MockAuthMockRecorder <span class="cov0" title="0">{
+        return m.recorder
+}</span>
+
+// Login mocks base method.
+func (m *MockAuth) Login(arg0 context.Context, arg1, arg2 string) (string, error) <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Login", arg0, arg1, arg2)
+        ret0, _ := ret[0].(string)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Login indicates an expected call of Login.
+func (mr *MockAuthMockRecorder) Login(arg0, arg1, arg2 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Login", reflect.TypeOf((*MockAuth)(nil).Login), arg0, arg1, arg2)
+}</span>
+
+// Verify mocks base method.
+func (m *MockAuth) Verify(arg0 context.Context, arg1, arg2 string) (*Claims, error) <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Verify", arg0, arg1, arg2)
+        ret0, _ := ret[0].(*Claims)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Verify indicates an expected call of Verify.
+func (mr *MockAuthMockRecorder) Verify(arg0, arg1, arg2 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Verify", reflect.TypeOf((*MockAuth)(nil).Verify), arg0, arg1, arg2)
+}</span>
+</pre>
+		
+		<pre class="file" id="file22" style="display: none">package core
+
+import (
+        "context"
+        "errors"
+        "fmt"
+        "log/slog"
+        "time"
+
+        "github.com/golang-jwt/jwt/v5"
+        "golang.org/x/crypto/bcrypt"
+        "github.com/exerayy/xkcd-comics-search/search-services/auth/config"
+)
+
+const dummyHash = "$2a$10$eFQAs73roRak25GxqdLR5OCBYzPVCnqbF/WphXtnwwCs7bPn0DT1a"
+
+// Authentication, Authorization, Accounting
+type AAA struct {
+        db          DB
+        tokenTTL    time.Duration
+        secretKey   string
+        tokenIssuer string
+        log         *slog.Logger
+}
+
+func New(log *slog.Logger, adminCfg config.AdminConfig, jwtCfg config.JWTConfig, tokenTTL time.Duration, db DB) (*AAA, error) <span class="cov8" title="6">{
+        if jwtCfg.SecretKey == "" </span><span class="cov1" title="1">{
+                return nil, errors.New("JWT_SECRET_KEY is required")
+        }</span>
+        <span class="cov7" title="5">if adminCfg.Password == "" </span><span class="cov1" title="1">{
+                return nil, errors.New("ADMIN_PASSWORD are required")
+        }</span>
+
+        <span class="cov6" title="4">aaa := &amp;AAA{
+                db:          db,
+                tokenTTL:    tokenTTL,
+                secretKey:   jwtCfg.SecretKey,
+                tokenIssuer: jwtCfg.Issuer,
+                log:         log,
+        }
+
+        err := aaa.addUser(context.Background(), adminCfg.Username, adminCfg.Password, AdminRole)
+        if err != nil &amp;&amp; !errors.Is(err, ErrUserAlreadyExists) </span><span class="cov3" title="2">{
+                return nil, err
+        }</span>
+
+        <span class="cov3" title="2">return aaa, nil</span>
+}
+
+func (a *AAA) Login(ctx context.Context, name, password string) (string, error) <span class="cov6" title="4">{
+        user, exists, err := a.db.GetUser(ctx, name)
+        if err != nil </span><span class="cov1" title="1">{
+                a.log.Error("failed to get user", "name", name, "error", err)
+                return "", err
+        }</span>
+        // Защита от timing attack
+        <span class="cov5" title="3">hash := dummyHash
+        if exists </span><span class="cov3" title="2">{
+                hash = user.HashedPassword
+        }</span>
+
+        <span class="cov5" title="3">err = checkPasswordHash(hash, password)
+        if !exists </span><span class="cov1" title="1">{
+                a.log.Warn("login attempt failed", "name", name)
+                return "", ErrUserNotFound
+        }</span>
+        <span class="cov3" title="2">if err != nil </span><span class="cov1" title="1">{
+                a.log.Warn("login attempt failed", "name", name)
+                return "", ErrInvalidCredentials
+        }</span>
+
+        <span class="cov1" title="1">tokenString, err := generateToken(name, user.Role, a.tokenIssuer, a.secretKey, a.tokenTTL)
+        if err != nil </span><span class="cov0" title="0">{
+                a.log.Error("failed to generate token", "error", err)
+                return "", fmt.Errorf("failed to generate token: %w", err)
+        }</span>
+
+        <span class="cov1" title="1">a.log.Info("user logged in successfully", "name", name)
+        return tokenString, nil</span>
+}
+
+func (a *AAA) Verify(ctx context.Context, tokenString, requiredRole string) (*Claims, error) <span class="cov10" title="10">{
+        token, err := jwt.ParseWithClaims(tokenString, &amp;Claims{}, func(token *jwt.Token) (interface{}, error) </span><span class="cov9" title="9">{
+                if _, ok := token.Method.(*jwt.SigningMethodHMAC); !ok </span><span class="cov0" title="0">{
+                        return nil, ErrInvalidToken
+                }</span>
+                <span class="cov9" title="9">return []byte(a.secretKey), nil</span>
+        },
+                jwt.WithIssuer(a.tokenIssuer),
+                jwt.WithExpirationRequired(),
+        )
+
+        <span class="cov10" title="10">if err != nil </span><span class="cov8" title="7">{
+                a.log.Error("failed to parse token", "error", err)
+                return nil, ErrInvalidToken
+        }</span>
+
+        <span class="cov5" title="3">if !token.Valid </span><span class="cov0" title="0">{
+                return nil, ErrInvalidToken
+        }</span>
+
+        <span class="cov5" title="3">claims, ok := token.Claims.(*Claims)
+        if !ok </span><span class="cov0" title="0">{
+                return nil, ErrInvalidToken
+        }</span>
+
+        <span class="cov5" title="3">subject, err := claims.GetSubject()
+        if err != nil </span><span class="cov0" title="0">{
+                a.log.Error("token has invalid subject", "subject", subject, "error", err)
+                return nil, ErrInvalidToken
+        }</span>
+        <span class="cov5" title="3">if subject != requiredRole </span><span class="cov1" title="1">{
+                a.log.Warn("insufficient privileges", "role", subject, "expected_role", requiredRole)
+                return nil, ErrInsufficientPrivileges
+        }</span>
+
+        <span class="cov3" title="2">exp, err := claims.GetExpirationTime()
+        if err != nil || exp == nil || exp.Before(time.Now()) </span><span class="cov0" title="0">{
+                a.log.Warn("token expired", "exp", exp, "error", err)
+                return nil, ErrTokenExpired
+        }</span>
+
+        <span class="cov3" title="2">return claims, nil</span>
+}
+
+func (a *AAA) addUser(ctx context.Context, name, password, role string) error <span class="cov10" title="10">{
+        if name == "" || password == "" </span><span class="cov3" title="2">{
+                a.log.Warn("username or password is empty")
+                return errors.New("name and password cannot be empty")
+        }</span>
+
+        <span class="cov9" title="8">_, exists, err := a.db.GetUser(ctx, name)
+        if exists </span><span class="cov3" title="2">{
+                a.log.Warn(ErrUserAlreadyExists.Error(), "name", name)
+                return ErrUserAlreadyExists
+        }</span>
+        <span class="cov8" title="6">if err != nil </span><span class="cov3" title="2">{
+                a.log.Error("failed to get user", "name", name, "error", err)
+                return err
+        }</span>
+
+        <span class="cov6" title="4">hashedPassword, err := hashPassword(password)
+        if err != nil </span><span class="cov0" title="0">{
+                a.log.Error("failed to hash password", "error", err)
+                return fmt.Errorf("failed to hash password: %w", err)
+        }</span>
+
+        <span class="cov6" title="4">err = a.db.CreateUser(ctx, UserDB{
+                Name:           name,
+                HashedPassword: hashedPassword,
+                Role:           role,
+        })
+        if err != nil </span><span class="cov3" title="2">{
+                a.log.Error("failed to create user", "error", err)
+                return fmt.Errorf("failed to create user: %w", err)
+        }</span>
+
+        <span class="cov3" title="2">a.log.Info("user added", "name", name)
+        return nil</span>
+}
+
+func generateToken(name, role, issuer, secretKey string, tokenTTL time.Duration) (string, error) <span class="cov9" title="8">{
+        claims := Claims{
+                Name: name,
+                RegisteredClaims: jwt.RegisteredClaims{
+                        Issuer:    issuer,
+                        Subject:   role,
+                        ExpiresAt: jwt.NewNumericDate(time.Now().Add(tokenTTL)),
+                        IssuedAt:  jwt.NewNumericDate(time.Now()),
+                },
+        }
+
+        token := jwt.NewWithClaims(jwt.SigningMethodHS256, claims)
+        return token.SignedString([]byte(secretKey))
+}</span>
+
+func hashPassword(password string) (string, error) <span class="cov6" title="4">{
+        bytes, err := bcrypt.GenerateFromPassword([]byte(password), bcrypt.DefaultCost)
+        return string(bytes), err
+}</span>
+
+func checkPasswordHash(hash, password string) error <span class="cov5" title="3">{
+        return bcrypt.CompareHashAndPassword([]byte(hash), []byte(password))
+}</span>
+</pre>
+		
+		<pre class="file" id="file23" style="display: none">package main
+
+import (
+        "context"
+        "flag"
+        "fmt"
+        "log/slog"
+        "net"
+        "os"
+        "os/signal"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/reflection"
+        "github.com/exerayy/xkcd-comics-search/search-services/auth/adapters/db"
+        authgrpc "github.com/exerayy/xkcd-comics-search/search-services/auth/adapters/grpc"
+        "github.com/exerayy/xkcd-comics-search/search-services/auth/config"
+        "github.com/exerayy/xkcd-comics-search/search-services/auth/core"
+        authpb "github.com/exerayy/xkcd-comics-search/search-services/proto/auth"
+)
+
+func main() <span class="cov0" title="0">{
+        var configPath string
+        flag.StringVar(&amp;configPath, "config", "config.yaml", "server configuration file")
+        flag.Parse()
+        cfg := config.MustLoad(configPath)
+
+        log := mustMakeLogger(cfg.LogLevel)
+
+        if err := run(cfg, log); err != nil </span><span class="cov0" title="0">{
+                log.Error("server failed", "error", err)
+                os.Exit(1)
+        }</span>
+}
+
+func run(cfg config.Config, log *slog.Logger) error <span class="cov0" title="0">{
+        log.Info("starting server")
+        log.Debug("debug messages are enabled")
+
+        storage, err := db.New(log, cfg.DBAddress)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to connect to db: %v", err)
+        }</span>
+        <span class="cov0" title="0">defer storage.Close()
+
+        auth, err := core.New(log, cfg.Admin, cfg.JWT, cfg.TokenTTL, storage)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed create Auth service: %v", err)
+        }</span>
+
+        <span class="cov0" title="0">listener, err := net.Listen("tcp", cfg.Address)
+        if err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to listen: %v", err)
+        }</span>
+
+        <span class="cov0" title="0">s := grpc.NewServer()
+        authpb.RegisterAuthServiceServer(s, authgrpc.NewServer(auth))
+        reflection.Register(s)
+
+        ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
+        defer stop()
+
+        go func() </span><span class="cov0" title="0">{
+                &lt;-ctx.Done()
+                log.Debug("shutting down server")
+                s.GracefulStop()
+        }</span>()
+
+        <span class="cov0" title="0">if err := s.Serve(listener); err != nil </span><span class="cov0" title="0">{
+                return fmt.Errorf("failed to serve: %v", err)
+        }</span>
+        <span class="cov0" title="0">return nil</span>
+}
+
+func mustMakeLogger(logLevel string) *slog.Logger <span class="cov0" title="0">{
+        var level slog.Level
+        switch logLevel </span>{
+        case "DEBUG":<span class="cov0" title="0">
+                level = slog.LevelDebug</span>
+        case "INFO":<span class="cov0" title="0">
+                level = slog.LevelInfo</span>
+        case "ERROR":<span class="cov0" title="0">
+                level = slog.LevelError</span>
+        default:<span class="cov0" title="0">
+                panic("unknown log level: " + logLevel)</span>
+        }
+        <span class="cov0" title="0">handler := slog.NewTextHandler(os.Stderr, &amp;slog.HandlerOptions{Level: level})
+        return slog.New(handler)</span>
+}
+</pre>
+		
+		<pre class="file" id="file24" style="display: none">package db
+
+import (
+        "context"
+        "database/sql"
+        "fmt"
+        "log/slog"
+        "time"
+
+        _ "github.com/jackc/pgx/v5/stdlib"
+        "github.com/jmoiron/sqlx"
+        "github.com/lib/pq"
+        "github.com/exerayy/xkcd-comics-search/search-services/search/core"
+)
+
+const (
+        // expectedComicsCount - примерное количество комиксов в БД
+        // используется для предварительного выделения capacity map
+        expectedComicsCount = 3500
+
+        // expectedUniqueWords - примерное количество уникальных слов у комиксов в БД
+        // используется для предварительного выделения capacity map
+        expectedUniqueWords = 15000
+
+        // maxOpenConns - максимальное количество открытых подключений к БД
+        // 25 - умеренное значение, чтобы не перегружать БД
+        // 40% от maxOpenConns - баланс между удержанием ресурсов и готовностью к нагрузке
+        maxOpenConns = 25
+
+        // maxIdleConns - количество простаивающих подключений, готовых к использованию
+        // 10 - поддерживает горячий резерв для быстрого ответа на пиковые нагрузки
+        maxIdleConns = 10
+
+        // connMaxLifetime - максимальное время жизни подключения
+        // 30 минут - достаточно для длительных операций, но не настолько долго, чтобы накопить проблемы
+        connMaxLifetime = 30 * time.Minute
+
+        // connMaxIdleTime - максимальное время простоя подключения до закрытия
+        // 5 минут - баланс между удержанием ресурсов и готовностью к всплескам
+        connMaxIdleTime = 5 * time.Minute
+)
+
+type DB struct {
+        log  *slog.Logger
+        conn *sqlx.DB
+}
+
+type Comic struct {
+        ID         int64  `db:"id"`
+        ImageURL   string `db:"image_url"`
+        MatchCount int64  `db:"match_count"`
+}
+
+func New(log *slog.Logger, address string) (*DB, error) <span class="cov0" title="0">{
+        db, err := sqlx.Connect("pgx", address)
+        if err != nil </span><span class="cov0" title="0">{
+                log.Error("connection problem", "address", address, "error", err)
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">db.SetMaxOpenConns(maxOpenConns)
+        db.SetMaxIdleConns(maxIdleConns)
+        db.SetConnMaxLifetime(connMaxLifetime)
+        db.SetConnMaxIdleTime(connMaxIdleTime)
+
+        return &amp;DB{
+                log:  log,
+                conn: db,
+        }, nil</span>
+}
+
+func (db *DB) Close() <span class="cov0" title="0">{
+        err := db.conn.Close()
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to close connection", "error", err)
+        }</span>
+}
+
+// Поиск комиксов по ключевым словам с сортировкой по количеству совпадений.
+// При all = true - выводятся все подходящие записи из БД
+//
+// Алгоритм работы:
+// 1. Фильтрация: words &amp;&amp; $1::text[]
+//   - комикс содержит хотя бы одно из искомых слов
+//
+// 2. Подсчет совпадений: подзапрос
+//   - unnest(c.words) разворачивает массив слов
+//   - COUNT(*) подсчитывает количество слов в комиксе, которые присутствуют в searchWords
+//
+// 3. Сортировка (Ранжирование по релевантности): ORDER BY m.match_count DESC, array_length(words, 1), c.id DESC
+//   - Сначала комиксы с наибольшим количеством совпадений
+//   - Затем комиксы с наименьшим количеством слов в words (чем меньше других лишних слов, тем лучше)
+//   - Затем по убыванию id (для стабильности запроса, а также для того чтобы первые комиксы были новее)
+func (db *DB) SelectByWords(ctx context.Context, searchWords []string, limit int64, all bool) ([]core.Comic, error) <span class="cov0" title="0">{
+        query := `
+        SELECT 
+                c.id, 
+                c.image_url,
+                (
+                        SELECT COUNT(*)
+                        FROM unnest(c.words) AS w
+                        WHERE w = ANY($1::text[])
+                ) as match_count
+        FROM comics c
+        WHERE c.status_ok = true 
+        AND c.words &amp;&amp; $1::text[]
+        ORDER BY match_count DESC, array_length(c.words, 1), c.id DESC
+        LIMIT $2
+        `
+        sqlLimit := sql.NullInt64{}
+        if !all </span><span class="cov0" title="0">{
+                sqlLimit = sql.NullInt64{
+                        Int64: limit,
+                        Valid: true,
+                }
+        }</span>
+        <span class="cov0" title="0">var comics []Comic
+        err := db.conn.SelectContext(ctx, &amp;comics, query, pq.Array(searchWords), sqlLimit)
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to get comics", "error", err)
+                return nil, fmt.Errorf("failed to get comic: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">resComics := make([]core.Comic, len(comics))
+        for i, comic := range comics </span><span class="cov0" title="0">{
+                resComics[i] = core.Comic{
+                        ID:       comic.ID,
+                        ImageURL: comic.ImageURL,
+                }
+        }</span>
+
+        <span class="cov0" title="0">return resComics, nil</span>
+}
+
+// SelectComicsIndexData - возвращает maps для индекса
+// - map для подсчета количества совпадений: word -&gt; ids (где встречается word)
+// - map для сортировки по количеству слов: id -&gt; words_length
+func (db *DB) SelectComicsIndexData(ctx context.Context) (map[string][]int64, map[int64]int64, error) <span class="cov0" title="0">{
+        query := `
+    SELECT id, words, array_length(words, 1)
+    FROM comics
+    WHERE status_ok = true
+    `
+
+        rows, err := db.conn.QueryContext(ctx, query)
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to select comics data", "error", err)
+                return nil, nil, fmt.Errorf("failed to select comics data: %w", err)
+        }</span>
+        <span class="cov0" title="0">defer func() </span><span class="cov0" title="0">{
+                if closeErr := rows.Close(); closeErr != nil </span><span class="cov0" title="0">{
+                        db.log.Error("failed to close rows", "error", closeErr)
+                }</span>
+        }()
+
+        <span class="cov0" title="0">wordToIDs := make(map[string][]int64, expectedUniqueWords)
+        idToLength := make(map[int64]int64, expectedComicsCount)
+
+        var id int64
+        var words []string
+        var length int64
+        for rows.Next() </span><span class="cov0" title="0">{
+                err = rows.Scan(&amp;id, pq.Array(&amp;words), &amp;length)
+                if err != nil </span><span class="cov0" title="0">{
+                        db.log.Error("failed to scan comic row", "error", err)
+                        return nil, nil, fmt.Errorf("failed to scan comic row: %w", err)
+                }</span>
+
+                <span class="cov0" title="0">idToLength[id] = length
+
+                for _, word := range words </span><span class="cov0" title="0">{
+                        wordToIDs[word] = append(wordToIDs[word], id)
+                }</span>
+        }
+
+        <span class="cov0" title="0">if err = rows.Err(); err != nil </span><span class="cov0" title="0">{
+                db.log.Error("comics rows iteration error", "error", err)
+                return nil, nil, fmt.Errorf("comics rows iteration error: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">return wordToIDs, idToLength, nil</span>
+}
+
+// SelectComicsByIDsPreserveOrder - возвращает комиксы по указанным ids, строго в том же порядке
+func (db *DB) SelectComicsByIDsPreserveOrder(ctx context.Context, ids []int64) ([]core.Comic, error) <span class="cov0" title="0">{
+        query := `
+        SELECT id, image_url
+        FROM comics
+        WHERE status_ok = true AND id = ANY($1)
+    `
+
+        rows, err := db.conn.QueryContext(ctx, query, pq.Array(ids))
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to query comics", "error", err)
+                return nil, fmt.Errorf("failed to query comics: %w", err)
+        }</span>
+        <span class="cov0" title="0">defer func() </span><span class="cov0" title="0">{
+                if closeErr := rows.Close(); closeErr != nil </span><span class="cov0" title="0">{
+                        db.log.Error("failed to close rows", "error", closeErr)
+                }</span>
+        }()
+
+        <span class="cov0" title="0">idImageURL := make(map[int64]string, len(ids))
+        var id int64
+        var imageURL string
+        for rows.Next() </span><span class="cov0" title="0">{
+                err = rows.Scan(&amp;id, &amp;imageURL)
+                if err != nil </span><span class="cov0" title="0">{
+                        db.log.Error("failed to scan row", "error", err)
+                        return nil, fmt.Errorf("failed to scan row: %w", err)
+                }</span>
+
+                <span class="cov0" title="0">idImageURL[id] = imageURL</span>
+        }
+        <span class="cov0" title="0">if err = rows.Err(); err != nil </span><span class="cov0" title="0">{
+                db.log.Error("rows iteration error", "error", err)
+                return nil, fmt.Errorf("rows iteration error: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">comics := make([]core.Comic, len(ids))
+        for i, id := range ids </span><span class="cov0" title="0">{
+                comics[i] = core.Comic{
+                        ID:       id,
+                        ImageURL: idImageURL[id],
+                }
+        }</span>
+
+        <span class="cov0" title="0">return comics, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file25" style="display: none">package event
+
+import (
+        "context"
+        "fmt"
+        "log/slog"
+
+        "github.com/nats-io/nats.go"
+        "github.com/exerayy/xkcd-comics-search/search-services/search/core"
+)
+
+type Subscriber struct {
+        log     *slog.Logger
+        service core.Index
+        natsSub core.Subscriber
+        stopCh  chan struct{}
+}
+
+func NewSubscriber(log *slog.Logger, service core.Index, natsSub core.Subscriber) *Subscriber <span class="cov0" title="0">{
+        return &amp;Subscriber{
+                log:     log,
+                service: service,
+                natsSub: natsSub,
+                stopCh:  make(chan struct{}),
+        }
+}</span>
+
+func (s *Subscriber) Start(ctx context.Context) error <span class="cov0" title="0">{
+        s.log.Info("starting event subscriber")
+        ch, err := s.natsSub.SubscribeChan(ctx)
+        if err != nil </span><span class="cov0" title="0">{
+                s.log.Error("failed to subscribe to event", "error", err)
+                return fmt.Errorf("failed to subscribe to event: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">go s.run(ctx, ch)
+        return nil</span>
+}
+
+func (s *Subscriber) run(ctx context.Context, ch &lt;-chan *nats.Msg) <span class="cov0" title="0">{
+        for </span><span class="cov0" title="0">{
+                select </span>{
+                case msg := &lt;-ch:<span class="cov0" title="0">
+                        switch msg.Subject </span>{
+                        case core.SubjectUpdated:<span class="cov0" title="0">
+                                if err := s.service.BuildIndex(ctx); err != nil </span><span class="cov0" title="0">{
+                                        s.log.Error("failed to build index", "error", err)
+                                        continue</span>
+                                }
+                                <span class="cov0" title="0">s.log.Info("build index success by subscriber")</span>
+
+                        case core.SubjectReset:<span class="cov0" title="0">
+                                if err := s.service.ClearIndex(ctx); err != nil </span><span class="cov0" title="0">{
+                                        s.log.Error("failed to clear index", "error", err)
+                                        continue</span>
+                                }
+                                <span class="cov0" title="0">s.log.Info("clear index success by subscriber")</span>
+
+                        default:<span class="cov0" title="0">
+                                s.log.Error("unknown subject", "subject", msg.Subject)</span>
+                        }
+
+                case &lt;-s.stopCh:<span class="cov0" title="0">
+                        s.log.Info("event subscriber stopped")
+                        return</span>
+
+                case &lt;-ctx.Done():<span class="cov0" title="0">
+                        s.log.Info("context cancelled, stopping subscriber", "error", ctx.Err())
+                        return</span>
+                }
+        }
+}
+
+func (s *Subscriber) Stop() <span class="cov0" title="0">{
+        s.log.Info("stopping event subscriber")
+        close(s.stopCh)
+}</span>
+</pre>
+		
+		<pre class="file" id="file26" style="display: none">package grpc
+
+import (
+        "context"
+
+        "google.golang.org/grpc/codes"
+        "google.golang.org/grpc/status"
+        "google.golang.org/protobuf/types/known/emptypb"
+        searchpb "github.com/exerayy/xkcd-comics-search/search-services/proto/search"
+        "github.com/exerayy/xkcd-comics-search/search-services/search/core"
+)
+
+func NewServer(service core.Searcher) *Server <span class="cov10" title="6">{
+        return &amp;Server{service: service}
+}</span>
+
+type Server struct {
+        searchpb.UnimplementedSearchServer
+        service core.Searcher
+}
+
+func (s *Server) Ping(_ context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) <span class="cov1" title="1">{
+        return &amp;emptypb.Empty{}, nil
+}</span>
+
+// Search выполняет поиск комиксов по фразе
+// Параметр limit определяет максимальное количество возвращаемых результатов
+// Если limit = -1, будут возвращены все найденные комиксы
+func (s *Server) Search(ctx context.Context, in *searchpb.SearchRequest) (*searchpb.SearchResponse, error) <span class="cov4" title="2">{
+        comics, err := s.service.Search(ctx, in.Phrase, in.Limit)
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.Internal, err.Error())
+        }</span>
+
+        <span class="cov1" title="1">return buildSearchResponse(comics), nil</span>
+}
+
+// ISearch выполняет поиск комиксов по фразе используя индекс
+// Параметр limit определяет максимальное количество возвращаемых результатов
+// Если limit = -1, будут возвращены все найденные комиксы
+func (s *Server) ISearch(ctx context.Context, in *searchpb.SearchRequest) (*searchpb.SearchResponse, error) <span class="cov4" title="2">{
+        comics, err := s.service.ISearch(ctx, in.Phrase, in.Limit)
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.Internal, err.Error())
+        }</span>
+
+        <span class="cov1" title="1">return buildSearchResponse(comics), nil</span>
+}
+
+func buildSearchResponse(comics []core.Comic) *searchpb.SearchResponse <span class="cov4" title="2">{
+        comicsResponse := make([]*searchpb.Comic, len(comics))
+        for i, comic := range comics </span><span class="cov4" title="2">{
+                comicsResponse[i] = &amp;searchpb.Comic{
+                        Id:     comic.ID,
+                        ImgUrl: comic.ImageURL,
+                }
+        }</span>
+        <span class="cov4" title="2">return &amp;searchpb.SearchResponse{
+                Comics: comicsResponse,
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file27" style="display: none">package initiator
+
+import (
+        "context"
+        "fmt"
+        "log/slog"
+        "time"
+
+        "github.com/exerayy/xkcd-comics-search/search-services/search/core"
+)
+
+type IndexInitiator struct {
+        log      *slog.Logger
+        service  core.Index
+        interval time.Duration
+        stopCh   chan struct{}
+}
+
+func NewIndexInitiator(logger *slog.Logger, service core.Index, interval time.Duration) *IndexInitiator <span class="cov0" title="0">{
+        return &amp;IndexInitiator{
+                log:      logger,
+                service:  service,
+                interval: interval,
+                stopCh:   make(chan struct{}),
+        }
+}</span>
+
+func (i *IndexInitiator) Start(ctx context.Context) error <span class="cov0" title="0">{
+        i.log.Info("starting index initiator", "interval", i.interval)
+        i.log.Info("building index immediately on start")
+        if err := i.service.BuildIndex(ctx); err != nil </span><span class="cov0" title="0">{
+                i.log.Error("failed to build index on start", "error", err)
+                return fmt.Errorf("failed to build index on start: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">go i.run(ctx)
+        return nil</span>
+}
+
+func (i *IndexInitiator) run(ctx context.Context) <span class="cov0" title="0">{
+        ticker := time.NewTicker(i.interval)
+        defer ticker.Stop()
+        for </span><span class="cov0" title="0">{
+                select </span>{
+                case &lt;-ticker.C:<span class="cov0" title="0">
+                        i.log.Info("rebuilding index by timer")
+                        if err := i.service.BuildIndex(ctx); err != nil </span><span class="cov0" title="0">{
+                                i.log.Error("failed to rebuild index", "error", err)
+                        }</span>
+                case &lt;-i.stopCh:<span class="cov0" title="0">
+                        i.log.Info("index initiator stopped")
+                        return</span>
+                case &lt;-ctx.Done():<span class="cov0" title="0">
+                        i.log.Info("context cancelled, stopping initiator", "error", ctx.Err())
+                        return</span>
+                }
+        }
+}
+
+func (i *IndexInitiator) Stop() <span class="cov0" title="0">{
+        i.log.Info("stopping index initiator")
+        close(i.stopCh)
+}</span>
+</pre>
+		
+		<pre class="file" id="file28" style="display: none">package nats
+
+import (
+        "context"
+        "fmt"
+        "log/slog"
+
+        "github.com/nats-io/nats.go"
+        "github.com/exerayy/xkcd-comics-search/search-services/search/core"
+)
+
+type Subscriber struct {
+        log  *slog.Logger
+        conn *nats.Conn
+        subs []*nats.Subscription
+}
+
+func NewSubscriber(log *slog.Logger, address string) (*Subscriber, error) <span class="cov0" title="0">{
+        nc, err := nats.Connect(address)
+        if err != nil </span><span class="cov0" title="0">{
+                log.Error("nats connection problem", "address", address, "error", err)
+                return nil, err
+        }</span>
+
+        <span class="cov0" title="0">slog.Info("connected to broker")
+
+        return &amp;Subscriber{
+                log:  log,
+                conn: nc,
+        }, nil</span>
+}
+
+func (s *Subscriber) SubscribeChan(ctx context.Context) (chan *nats.Msg, error) <span class="cov0" title="0">{
+        ch := make(chan *nats.Msg, 1)
+
+        err := s.subscribeChan(ctx, core.SubjectUpdated, ch)
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+
+        <span class="cov0" title="0">err = s.subscribeChan(ctx, core.SubjectReset, ch)
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+
+        <span class="cov0" title="0">s.log.Info("subscribed to events",
+                "update_subject", core.SubjectUpdated,
+                "reset_subject", core.SubjectReset)
+
+        return ch, nil</span>
+}
+
+func (s *Subscriber) subscribeChan(_ context.Context, subject string, ch chan *nats.Msg) error <span class="cov0" title="0">{
+        sub, err := s.conn.ChanSubscribe(subject, ch)
+        if err != nil </span><span class="cov0" title="0">{
+                s.log.Error("failed to subscribe chan", "subject", subject, "error", err)
+                return fmt.Errorf("failed to subscribe chan to %s: %w", subject, err)
+        }</span>
+
+        <span class="cov0" title="0">s.subs = append(s.subs, sub)
+        return nil</span>
+}
+
+func (s *Subscriber) Close() <span class="cov0" title="0">{
+        s.log.Info("closing nats subscriber")
+
+        for _, sub := range s.subs </span><span class="cov0" title="0">{
+                if err := sub.Unsubscribe(); err != nil </span><span class="cov0" title="0">{
+                        s.log.Error("failed to unsubscribe", "error", err)
+                }</span>
+        }
+
+        <span class="cov0" title="0">if s.conn != nil &amp;&amp; !s.conn.IsClosed() </span><span class="cov0" title="0">{
+                s.conn.Close()
+                s.log.Info("nats connection closed")
+        }</span>
+}
+</pre>
+		
+		<pre class="file" id="file29" style="display: none">package words
+
+import (
+        "context"
+        "log/slog"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/credentials/insecure"
+        wordspb "github.com/exerayy/xkcd-comics-search/search-services/proto/words"
+        "github.com/exerayy/xkcd-comics-search/search-services/search/core"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client wordspb.WordsClient
+}
+
+func NewClient(address string, log *slog.Logger) (*Client, error) <span class="cov0" title="0">{
+        conn, err := grpc.NewClient(address, grpc.WithTransportCredentials(insecure.NewCredentials()))
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">return &amp;Client{
+                client: wordspb.NewWordsClient(conn),
+                log:    log,
+        }, nil</span>
+}
+
+func (c Client) Norm(ctx context.Context, phrase string) ([]string, error) <span class="cov10" title="2">{
+        if phrase == "" </span><span class="cov1" title="1">{
+                return nil, core.ErrBadArguments
+        }</span>
+
+        <span class="cov1" title="1">resp, err := c.client.Norm(ctx, &amp;wordspb.WordsRequest{Phrase: phrase})
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov1" title="1">return resp.Words, nil</span>
+}
+
+func (c Client) Ping(ctx context.Context) error <span class="cov1" title="1">{
+        _, err := c.client.Ping(ctx, nil)
+        return err
+}</span>
+</pre>
+		
+		<pre class="file" id="file30" style="display: none">package config
+
+import (
+        "log"
+        "time"
+
+        "github.com/ilyakaznacheev/cleanenv"
+)
+
+type Config struct {
+        LogLevel      string        `yaml:"log_level" env:"LOG_LEVEL" env-default:"DEBUG"`
+        Address       string        `yaml:"search_address" env:"SEARCH_ADDRESS" env-default:":28083"`
+        DBAddress     string        `yaml:"db_address" env:"DB_ADDRESS" env-default:"postgres://postgres:password@postgres:5432/postgres"`
+        WordsAddress  string        `yaml:"words_address" env:"WORDS_ADDRESS" env-default:"words:28081"`
+        IndexTTL      time.Duration `yaml:"index_ttl" env:"INDEX_TTL" env-default:"24h"`
+        BrokerAddress string        `yaml:"broker_address" env:"BROKER_ADDRESS" env-default:"nats://nats:4222"`
+}
+
+func MustLoad(configPath string) Config <span class="cov0" title="0">{
+        var cfg Config
+
+        if configPath != "" </span><span class="cov0" title="0">{
+                if err := cleanenv.ReadConfig(configPath, &amp;cfg); err != nil </span><span class="cov0" title="0">{
+                        log.Fatalf("cannot read config %q: %s", configPath, err)
+                }</span>
+                <span class="cov0" title="0">return cfg</span>
+        }
+
+        <span class="cov0" title="0">if err := cleanenv.ReadEnv(&amp;cfg); err != nil </span><span class="cov0" title="0">{
+                log.Fatalf("error reading environment variables: %v", err)
+        }</span>
+        <span class="cov0" title="0">return cfg</span>
+}
+</pre>
+		
+		<pre class="file" id="file31" style="display: none">// Code generated by MockGen. DO NOT EDIT.
+// Source: github.com/exerayy/xkcd-comics-search/search-services/search/core (interfaces: DB,Words,Searcher)
+
+// Package core is a generated GoMock package.
+package core
+
+import (
+        context "context"
+        reflect "reflect"
+
+        gomock "github.com/golang/mock/gomock"
+)
+
+// MockDB is a mock of DB interface.
+type MockDB struct {
+        ctrl     *gomock.Controller
+        recorder *MockDBMockRecorder
+}
+
+// MockDBMockRecorder is the mock recorder for MockDB.
+type MockDBMockRecorder struct {
+        mock *MockDB
+}
+
+// NewMockDB creates a new mock instance.
+func NewMockDB(ctrl *gomock.Controller) *MockDB <span class="cov8" title="6">{
+        mock := &amp;MockDB{ctrl: ctrl}
+        mock.recorder = &amp;MockDBMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockDB) EXPECT() *MockDBMockRecorder <span class="cov10" title="9">{
+        return m.recorder
+}</span>
+
+// SelectByWords mocks base method.
+func (m *MockDB) SelectByWords(arg0 context.Context, arg1 []string, arg2 int64, arg3 bool) ([]Comic, error) <span class="cov5" title="3">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "SelectByWords", arg0, arg1, arg2, arg3)
+        ret0, _ := ret[0].([]Comic)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// SelectByWords indicates an expected call of SelectByWords.
+func (mr *MockDBMockRecorder) SelectByWords(arg0, arg1, arg2, arg3 interface{}) *gomock.Call <span class="cov5" title="3">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "SelectByWords", reflect.TypeOf((*MockDB)(nil).SelectByWords), arg0, arg1, arg2, arg3)
+}</span>
+
+// SelectComicsByIDsPreserveOrder mocks base method.
+func (m *MockDB) SelectComicsByIDsPreserveOrder(arg0 context.Context, arg1 []int64) ([]Comic, error) <span class="cov5" title="3">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "SelectComicsByIDsPreserveOrder", arg0, arg1)
+        ret0, _ := ret[0].([]Comic)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// SelectComicsByIDsPreserveOrder indicates an expected call of SelectComicsByIDsPreserveOrder.
+func (mr *MockDBMockRecorder) SelectComicsByIDsPreserveOrder(arg0, arg1 interface{}) *gomock.Call <span class="cov5" title="3">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "SelectComicsByIDsPreserveOrder", reflect.TypeOf((*MockDB)(nil).SelectComicsByIDsPreserveOrder), arg0, arg1)
+}</span>
+
+// SelectComicsIndexData mocks base method.
+func (m *MockDB) SelectComicsIndexData(arg0 context.Context) (map[string][]int64, map[int64]int64, error) <span class="cov5" title="3">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "SelectComicsIndexData", arg0)
+        ret0, _ := ret[0].(map[string][]int64)
+        ret1, _ := ret[1].(map[int64]int64)
+        ret2, _ := ret[2].(error)
+        return ret0, ret1, ret2
+}</span>
+
+// SelectComicsIndexData indicates an expected call of SelectComicsIndexData.
+func (mr *MockDBMockRecorder) SelectComicsIndexData(arg0 interface{}) *gomock.Call <span class="cov5" title="3">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "SelectComicsIndexData", reflect.TypeOf((*MockDB)(nil).SelectComicsIndexData), arg0)
+}</span>
+
+// MockWords is a mock of Words interface.
+type MockWords struct {
+        ctrl     *gomock.Controller
+        recorder *MockWordsMockRecorder
+}
+
+// MockWordsMockRecorder is the mock recorder for MockWords.
+type MockWordsMockRecorder struct {
+        mock *MockWords
+}
+
+// NewMockWords creates a new mock instance.
+func NewMockWords(ctrl *gomock.Controller) *MockWords <span class="cov8" title="6">{
+        mock := &amp;MockWords{ctrl: ctrl}
+        mock.recorder = &amp;MockWordsMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockWords) EXPECT() *MockWordsMockRecorder <span class="cov9" title="8">{
+        return m.recorder
+}</span>
+
+// Norm mocks base method.
+func (m *MockWords) Norm(arg0 context.Context, arg1 string) ([]string, error) <span class="cov9" title="8">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Norm", arg0, arg1)
+        ret0, _ := ret[0].([]string)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Norm indicates an expected call of Norm.
+func (mr *MockWordsMockRecorder) Norm(arg0, arg1 interface{}) *gomock.Call <span class="cov9" title="8">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Norm", reflect.TypeOf((*MockWords)(nil).Norm), arg0, arg1)
+}</span>
+
+// MockSearcher is a mock of Searcher interface.
+type MockSearcher struct {
+        ctrl     *gomock.Controller
+        recorder *MockSearcherMockRecorder
+}
+
+// MockSearcherMockRecorder is the mock recorder for MockSearcher.
+type MockSearcherMockRecorder struct {
+        mock *MockSearcher
+}
+
+// NewMockSearcher creates a new mock instance.
+func NewMockSearcher(ctrl *gomock.Controller) *MockSearcher <span class="cov0" title="0">{
+        mock := &amp;MockSearcher{ctrl: ctrl}
+        mock.recorder = &amp;MockSearcherMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockSearcher) EXPECT() *MockSearcherMockRecorder <span class="cov0" title="0">{
+        return m.recorder
+}</span>
+
+// ISearch mocks base method.
+func (m *MockSearcher) ISearch(arg0 context.Context, arg1 string, arg2 int64) ([]Comic, error) <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "ISearch", arg0, arg1, arg2)
+        ret0, _ := ret[0].([]Comic)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// ISearch indicates an expected call of ISearch.
+func (mr *MockSearcherMockRecorder) ISearch(arg0, arg1, arg2 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "ISearch", reflect.TypeOf((*MockSearcher)(nil).ISearch), arg0, arg1, arg2)
+}</span>
+
+// Search mocks base method.
+func (m *MockSearcher) Search(arg0 context.Context, arg1 string, arg2 int64) ([]Comic, error) <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Search", arg0, arg1, arg2)
+        ret0, _ := ret[0].([]Comic)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Search indicates an expected call of Search.
+func (mr *MockSearcherMockRecorder) Search(arg0, arg1, arg2 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Search", reflect.TypeOf((*MockSearcher)(nil).Search), arg0, arg1, arg2)
+}</span>
+</pre>
+		
+		<pre class="file" id="file32" style="display: none">package core
+
+import (
+        "context"
+        "fmt"
+        "log/slog"
+        "sort"
+        "sync"
+        "sync/atomic"
+)
+
+const SearchLimitAll = -1
+
+type Service struct {
+        log             *slog.Logger
+        db              DB
+        words           Words
+        indexWordIDs    map[string][]int64
+        indexWordsCount map[int64]int64
+        indexMu         sync.RWMutex
+        indexIsBuilding atomic.Bool
+}
+
+func NewService(log *slog.Logger, db DB, words Words) (*Service, error) <span class="cov10" title="19">{
+        return &amp;Service{
+                log:             log,
+                db:              db,
+                words:           words,
+                indexWordIDs:    make(map[string][]int64),
+                indexWordsCount: make(map[int64]int64),
+        }, nil
+}</span>
+
+func (s *Service) search(ctx context.Context, phrase string, limit int64, funcGetComics func(context.Context, []string, int64, bool) ([]Comic, error)) ([]Comic, error) <span class="cov8" title="12">{
+        all := limit == SearchLimitAll
+        if !all </span><span class="cov8" title="10">{
+                if limit &lt; 0 </span><span class="cov3" title="2">{
+                        s.log.Error("invalid limit value", "limit", limit)
+                        return nil, fmt.Errorf("invalid limit value: %d", limit)
+                }</span>
+
+                <span class="cov7" title="8">if limit == 0 </span><span class="cov3" title="2">{
+                        return []Comic{}, nil
+                }</span>
+        }
+
+        <span class="cov7" title="8">words, err := s.words.Norm(ctx, phrase)
+        if err != nil </span><span class="cov3" title="2">{
+                s.log.Error("failed to norm words", "error", err, "phrase", phrase)
+                return nil, fmt.Errorf("failed to norm words: %w", err)
+        }</span>
+
+        <span class="cov6" title="6">s.log.Debug("norm words", "phrase", phrase, "words", words)
+
+        comics, err := funcGetComics(ctx, words, limit, all)
+        if err != nil </span><span class="cov3" title="2">{
+                s.log.Error("failed to select comics by words", "error", err, "words", words, "limit", limit)
+                return nil, fmt.Errorf("failed to select comics by words: %w", err)
+        }</span>
+
+        <span class="cov5" title="4">return comics, nil</span>
+}
+
+func (s *Service) Search(ctx context.Context, phrase string, limit int64) ([]Comic, error) <span class="cov6" title="6">{
+        return s.search(ctx, phrase, limit, s.db.SelectByWords)
+}</span>
+
+func (s *Service) ISearch(ctx context.Context, phrase string, limit int64) ([]Comic, error) <span class="cov6" title="6">{
+        return s.search(ctx, phrase, limit, s.getComicsByWordsIndex)
+}</span>
+
+func (s *Service) getComicsByWordsIndex(ctx context.Context, searchWords []string, limit int64, all bool) ([]Comic, error) <span class="cov4" title="3">{
+        s.indexMu.RLock()
+        comicMatchCount := make(map[int64]int64)
+        for _, word := range searchWords </span><span class="cov5" title="4">{
+                for _, id := range s.indexWordIDs[word] </span><span class="cov6" title="7">{
+                        comicMatchCount[id]++
+                }</span>
+        }
+
+        <span class="cov4" title="3">countIDs := len(comicMatchCount)
+        ranks := make([]comicRank, 0, countIDs)
+        for id, count := range comicMatchCount </span><span class="cov6" title="6">{
+                ranks = append(ranks, comicRank{
+                        ID:         id,
+                        MatchCount: count,
+                        WordCount:  s.indexWordsCount[id],
+                })
+        }</span>
+        <span class="cov4" title="3">s.indexMu.RUnlock()
+
+        sortRanks(ranks)
+
+        if !all &amp;&amp; limit &lt; int64(countIDs) </span><span class="cov0" title="0">{
+                ranks = ranks[:limit]
+        }</span>
+
+        <span class="cov4" title="3">ids := make([]int64, len(ranks))
+        for i, rank := range ranks </span><span class="cov6" title="6">{
+                ids[i] = rank.ID
+        }</span>
+
+        <span class="cov4" title="3">comics, err := s.db.SelectComicsByIDsPreserveOrder(ctx, ids)
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to select comics by ids", "error", err, "ids", ids)
+                return nil, fmt.Errorf("failed to select comics by ids: %w", err)
+        }</span>
+
+        <span class="cov3" title="2">return comics, nil</span>
+}
+
+type comicRank struct {
+        ID         int64
+        MatchCount int64
+        WordCount  int64
+}
+
+func sortRanks(ranks []comicRank) <span class="cov6" title="7">{
+        sort.Slice(ranks, func(i, j int) bool </span><span class="cov8" title="10">{
+                if ranks[i].MatchCount != ranks[j].MatchCount </span><span class="cov4" title="3">{
+                        return ranks[i].MatchCount &gt; ranks[j].MatchCount
+                }</span>
+                <span class="cov6" title="7">if ranks[i].WordCount != ranks[j].WordCount </span><span class="cov5" title="5">{
+                        return ranks[i].WordCount &lt; ranks[j].WordCount
+                }</span>
+                <span class="cov3" title="2">return ranks[i].ID &gt; ranks[j].ID</span>
+        })
+}
+
+func (s *Service) BuildIndex(ctx context.Context) error <span class="cov6" title="6">{
+        if !s.indexIsBuilding.CompareAndSwap(false, true) </span><span class="cov4" title="3">{
+                return ErrAlreadyExists
+        }</span>
+        <span class="cov4" title="3">defer s.indexIsBuilding.Store(false)
+
+        wordToIDs, idToLength, err := s.db.SelectComicsIndexData(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to select comics data for index", "error", err)
+                return fmt.Errorf("failed to select comics data for index: %w", err)
+        }</span>
+
+        <span class="cov3" title="2">s.indexMu.Lock()
+        defer s.indexMu.Unlock()
+        s.indexWordIDs = wordToIDs
+        s.indexWordsCount = idToLength
+
+        s.log.Info("index was successfully built", "unique_words", len(wordToIDs), "comics_count", len(idToLength))
+        return nil</span>
+}
+
+func (s *Service) ClearIndex(_ context.Context) error <span class="cov3" title="2">{
+        if !s.indexIsBuilding.CompareAndSwap(false, true) </span><span class="cov1" title="1">{
+                return ErrAlreadyExists
+        }</span>
+        <span class="cov1" title="1">defer s.indexIsBuilding.Store(false)
+
+        s.indexMu.Lock()
+        defer s.indexMu.Unlock()
+        s.indexWordIDs = make(map[string][]int64)
+        s.indexWordsCount = make(map[int64]int64)
+
+        s.log.Info("index was successfully clear")
+        return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file33" style="display: none">package db
+
+import (
+        "embed"
+
+        "github.com/golang-migrate/migrate/v4"
+        "github.com/golang-migrate/migrate/v4/database/pgx"
+        "github.com/golang-migrate/migrate/v4/source/iofs"
+)
+
+//go:embed migrations/*.sql
+var migrationFiles embed.FS
+
+func (db *DB) Migrate() error <span class="cov0" title="0">{
+        db.log.Debug("running migration")
+        files, err := iofs.New(migrationFiles, "migrations") // get migrations from
+        if err != nil </span><span class="cov0" title="0">{
+                return err
+        }</span>
+        <span class="cov0" title="0">driver, err := pgx.WithInstance(db.conn.DB, &amp;pgx.Config{})
+        if err != nil </span><span class="cov0" title="0">{
+                return err
+        }</span>
+        <span class="cov0" title="0">m, err := migrate.NewWithInstance("iofs", files, "pgx", driver)
+        if err != nil </span><span class="cov0" title="0">{
+                return err
+        }</span>
+
+        <span class="cov0" title="0">err = m.Up()
+
+        if err != nil </span><span class="cov0" title="0">{
+                if err != migrate.ErrNoChange </span><span class="cov0" title="0">{
+                        db.log.Error("migration failed", "error", err)
+                        return err
+                }</span>
+                <span class="cov0" title="0">db.log.Debug("migration did not change anything")</span>
+        }
+
+        <span class="cov0" title="0">db.log.Debug("migration finished")
+        return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file34" style="display: none">package db
+
+import (
+        "context"
+        "fmt"
+        "log/slog"
+
+        _ "github.com/jackc/pgx/v5/stdlib"
+        "github.com/jmoiron/sqlx"
+        "github.com/exerayy/xkcd-comics-search/search-services/update/core"
+)
+
+type DB struct {
+        log  *slog.Logger
+        conn *sqlx.DB
+}
+
+type dbStats struct {
+        ComicsFetched int `db:"comics_fetched"`
+        WordsTotal    int `db:"words_total"`
+        WordsUnique   int `db:"words_unique"`
+}
+
+func New(log *slog.Logger, address string) (*DB, error) <span class="cov0" title="0">{
+
+        db, err := sqlx.Connect("pgx", address)
+        if err != nil </span><span class="cov0" title="0">{
+                log.Error("connection problem", "address", address, "error", err)
+                return nil, err
+        }</span>
+
+        <span class="cov0" title="0">return &amp;DB{
+                log:  log,
+                conn: db,
+        }, nil</span>
+}
+
+func (db *DB) Save(ctx context.Context, comics core.Comics) error <span class="cov0" title="0">{
+        query := `
+                INSERT INTO comics (id, url, image_url, words, date, status_ok, downloaded_at)
+                VALUES ($1, $2, $3, $4, $5, $6, NOW())
+                ON CONFLICT (id) DO UPDATE SET
+                        url = EXCLUDED.url,
+                        image_url = EXCLUDED.image_url,
+                        words = EXCLUDED.words,
+                        date = EXCLUDED.date,
+                        status_ok = EXCLUDED.status_ok,
+                        downloaded_at = NOW()
+        `
+
+        _, err := db.conn.ExecContext(ctx, query,
+                comics.ID,
+                comics.URL,
+                comics.ImageURL,
+                comics.Words,
+                comics.Date,
+                comics.StatusOK,
+        )
+
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to upsert comic", "id", comics.ID, "error", err)
+                return fmt.Errorf("failed to upsert comic %d: %w", comics.ID, err)
+        }</span>
+
+        <span class="cov0" title="0">db.log.Debug("comic saved successfully", "id", comics.ID, "words_count", len(comics.Words))
+        return nil</span>
+}
+
+func (db *DB) Stats(ctx context.Context) (core.DBStats, error) <span class="cov0" title="0">{
+        var stats dbStats
+
+        query := `
+        SELECT
+                COUNT(DISTINCT c.id) AS comics_fetched,
+                COALESCE(SUM(array_length(c.words, 1)), 0) AS words_total,
+                COUNT(DISTINCT w.word) AS words_unique
+        FROM comics c
+        LEFT JOIN LATERAL unnest(c.words) AS w(word) ON TRUE
+    `
+
+        err := db.conn.GetContext(ctx, &amp;stats, query)
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to get database stats", "error", err)
+                return core.DBStats{}, fmt.Errorf("failed to get database stats: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">db.log.Debug("database stats",
+                "comics", stats.ComicsFetched,
+                "total_words", stats.WordsTotal,
+                "unique_words", stats.WordsUnique)
+
+        return core.DBStats{
+                ComicsFetched: stats.ComicsFetched,
+                WordsTotal:    stats.WordsTotal,
+                WordsUnique:   stats.WordsUnique,
+        }, nil</span>
+}
+
+func (db *DB) IDsSorted(ctx context.Context) ([]int, error) <span class="cov0" title="0">{
+        query := `SELECT id FROM comics WHERE status_ok = true ORDER BY id`
+
+        var ids []int
+        err := db.conn.SelectContext(ctx, &amp;ids, query)
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to get comics ids", "error", err)
+                return nil, fmt.Errorf("failed to get comic IDs: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">return ids, nil</span>
+}
+
+func (db *DB) Drop(ctx context.Context) error <span class="cov0" title="0">{
+        query := `TRUNCATE TABLE comics`
+
+        _, err := db.conn.ExecContext(ctx, query)
+        if err != nil </span><span class="cov0" title="0">{
+                db.log.Error("failed to drop comics table", "error", err)
+                return fmt.Errorf("failed to drop comics table: %w", err)
+        }</span>
+
+        <span class="cov0" title="0">db.log.Info("successfully dropped all comics data")
+        return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file35" style="display: none">package grpc
+
+import (
+        "context"
+        "errors"
+
+        "google.golang.org/grpc/codes"
+        "google.golang.org/grpc/status"
+        "google.golang.org/protobuf/types/known/emptypb"
+        updatepb "github.com/exerayy/xkcd-comics-search/search-services/proto/update"
+        "github.com/exerayy/xkcd-comics-search/search-services/update/core"
+)
+
+func NewServer(service core.Updater) *Server <span class="cov10" title="12">{
+        return &amp;Server{service: service}
+}</span>
+
+type Server struct {
+        updatepb.UnimplementedUpdateServer
+        service core.Updater
+}
+
+func (s *Server) Ping(_ context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) <span class="cov1" title="1">{
+        return &amp;emptypb.Empty{}, nil
+}</span>
+
+func (s *Server) Status(ctx context.Context, _ *emptypb.Empty) (*updatepb.StatusReply, error) <span class="cov4" title="3">{
+        serviceStatus := s.service.Status(ctx)
+        resStatus := updatepb.Status_STATUS_UNSPECIFIED
+
+        switch serviceStatus </span>{
+        case core.StatusIdle:<span class="cov1" title="1">
+                resStatus = updatepb.Status_STATUS_IDLE</span>
+        case core.StatusRunning:<span class="cov1" title="1">
+                resStatus = updatepb.Status_STATUS_RUNNING</span>
+        }
+
+        <span class="cov4" title="3">return &amp;updatepb.StatusReply{
+                Status: resStatus,
+        }, nil</span>
+}
+
+func (s *Server) Update(ctx context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) <span class="cov4" title="3">{
+        err := s.service.Update(ctx)
+        if err != nil </span><span class="cov3" title="2">{
+                if errors.Is(err, core.ErrAlreadyExists) </span><span class="cov1" title="1">{
+                        return nil, status.Error(codes.AlreadyExists, "update is already running")
+                }</span>
+
+                <span class="cov1" title="1">return nil, status.Error(codes.Internal, err.Error())</span>
+        }
+        <span class="cov1" title="1">return &amp;emptypb.Empty{}, nil</span>
+}
+
+func (s *Server) Stats(ctx context.Context, _ *emptypb.Empty) (*updatepb.StatsReply, error) <span class="cov3" title="2">{
+        stats, err := s.service.Stats(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.Internal, err.Error())
+        }</span>
+
+        <span class="cov1" title="1">res := &amp;updatepb.StatsReply{
+                WordsTotal:    int64(stats.WordsTotal),
+                WordsUnique:   int64(stats.WordsUnique),
+                ComicsFetched: int64(stats.ComicsFetched),
+                ComicsTotal:   int64(stats.ComicsTotal),
+        }
+        return res, nil</span>
+}
+
+func (s *Server) Drop(ctx context.Context, _ *emptypb.Empty) (*emptypb.Empty, error) <span class="cov3" title="2">{
+        err := s.service.Drop(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, status.Error(codes.Internal, err.Error())
+        }</span>
+        <span class="cov1" title="1">return &amp;emptypb.Empty{}, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file36" style="display: none">package nats
+
+import (
+        "log/slog"
+
+        "github.com/nats-io/nats.go"
+        "github.com/exerayy/xkcd-comics-search/search-services/update/core"
+)
+
+type Publisher struct {
+        log  *slog.Logger
+        conn *nats.Conn
+}
+
+func NewPublisher(log *slog.Logger, address string) (*Publisher, error) <span class="cov0" title="0">{
+        nc, err := nats.Connect(address)
+        if err != nil </span><span class="cov0" title="0">{
+                log.Error("nats connection problem", "address", address, "error", err)
+                return nil, err
+        }</span>
+
+        <span class="cov0" title="0">slog.Info("connected to broker")
+
+        return &amp;Publisher{
+                log:  log,
+                conn: nc,
+        }, nil</span>
+}
+
+func (p *Publisher) PublishUpdatedEvent() error <span class="cov0" title="0">{
+        return p.publish(core.SubjectUpdated, []byte("XKCD DB has been updated"))
+}</span>
+
+func (p *Publisher) PublishResetEvent() error <span class="cov0" title="0">{
+        return p.publish(core.SubjectReset, []byte("XKCD DB has been reset"))
+}</span>
+
+func (p *Publisher) publish(subject string, data []byte) error <span class="cov0" title="0">{
+        err := p.conn.Publish(subject, data)
+        if err != nil </span><span class="cov0" title="0">{
+                p.log.Error("could not publish message", "subject", subject, "error", err)
+                return err
+        }</span>
+
+        <span class="cov0" title="0">p.log.Info("published message", "subject", subject)
+        return nil</span>
+}
+
+func (p *Publisher) Flush() error <span class="cov0" title="0">{
+        err := p.conn.Flush()
+        if err != nil </span><span class="cov0" title="0">{
+                p.log.Error("could not flush", "error", err)
+                return err
+        }</span>
+        <span class="cov0" title="0">return nil</span>
+}
+
+func (p *Publisher) Close() <span class="cov0" title="0">{
+        p.conn.Close()
+}</span>
+</pre>
+		
+		<pre class="file" id="file37" style="display: none">package words
+
+import (
+        "context"
+        "log/slog"
+
+        "google.golang.org/grpc"
+        "google.golang.org/grpc/credentials/insecure"
+        wordspb "github.com/exerayy/xkcd-comics-search/search-services/proto/words"
+        "github.com/exerayy/xkcd-comics-search/search-services/update/core"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client wordspb.WordsClient
+}
+
+func NewClient(address string, log *slog.Logger) (*Client, error) <span class="cov0" title="0">{
+        conn, err := grpc.NewClient(address, grpc.WithTransportCredentials(insecure.NewCredentials()))
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov0" title="0">return &amp;Client{
+                client: wordspb.NewWordsClient(conn),
+                log:    log,
+        }, nil</span>
+}
+
+func (c Client) Norm(ctx context.Context, phrase string) ([]string, error) <span class="cov10" title="2">{
+        if phrase == "" </span><span class="cov1" title="1">{
+                return nil, core.ErrBadArguments
+        }</span>
+
+        <span class="cov1" title="1">resp, err := c.client.Norm(ctx, &amp;wordspb.WordsRequest{Phrase: phrase})
+        if err != nil </span><span class="cov0" title="0">{
+                return nil, err
+        }</span>
+        <span class="cov1" title="1">return resp.Words, nil</span>
+}
+
+func (c Client) Ping(ctx context.Context) error <span class="cov1" title="1">{
+        _, err := c.client.Ping(ctx, nil)
+        return err
+}</span>
+</pre>
+		
+		<pre class="file" id="file38" style="display: none">package xkcd
+
+import (
+        "context"
+        "encoding/json"
+        "fmt"
+        "io"
+        "log/slog"
+        "net/http"
+        "time"
+
+        "github.com/exerayy/xkcd-comics-search/search-services/update/core"
+)
+
+const (
+        infoJSONEndpoint = "info.0.json"
+        dateLayout       = "2006-1-2"
+)
+
+type Client struct {
+        log    *slog.Logger
+        client http.Client
+        url    string
+}
+
+type xkcdResponse struct {
+        Num        int    `json:"num"`
+        Title      string `json:"title"`
+        Alt        string `json:"alt"`
+        Img        string `json:"img"`
+        Transcript string `json:"transcript"`
+        SafeTitle  string `json:"safe_title"`
+        Day        string `json:"day"`
+        Month      string `json:"month"`
+        Year       string `json:"year"`
+}
+
+func NewClient(url string, timeout time.Duration, log *slog.Logger) (*Client, error) <span class="cov10" title="12">{
+        if url == "" </span><span class="cov1" title="1">{
+                return nil, fmt.Errorf("empty base url specified")
+        }</span>
+        <span class="cov9" title="11">return &amp;Client{
+                client: http.Client{Timeout: timeout},
+                log:    log,
+                url:    url,
+        }, nil</span>
+}
+
+func (c Client) fetchComic(ctx context.Context, path string) (xkcdResponse, error) <span class="cov9" title="11">{
+        requestURL := fmt.Sprintf("%s/%s", c.url, path)
+
+        c.log.Debug("Fetching comic", "url", requestURL)
+
+        req, err := http.NewRequestWithContext(ctx, http.MethodGet, requestURL, nil)
+        if err != nil </span><span class="cov1" title="1">{
+                return xkcdResponse{}, fmt.Errorf("failed to create request: %w", err)
+        }</span>
+
+        <span class="cov9" title="10">resp, err := c.client.Do(req)
+        if err != nil </span><span class="cov0" title="0">{
+                return xkcdResponse{}, fmt.Errorf("failed to execute request: %w", err)
+        }</span>
+        <span class="cov9" title="10">defer func() </span><span class="cov9" title="10">{
+                if closeErr := resp.Body.Close(); closeErr != nil </span><span class="cov0" title="0">{
+                        c.log.Error("Failed to close response body", "error", closeErr)
+                }</span>
+        }()
+
+        <span class="cov9" title="10">if resp.StatusCode != http.StatusOK </span><span class="cov6" title="4">{
+                if resp.StatusCode == http.StatusNotFound </span><span class="cov3" title="2">{
+                        return xkcdResponse{}, fmt.Errorf("comic not found: status %d: %w", resp.StatusCode, core.ErrNotFound)
+                }</span>
+                <span class="cov3" title="2">return xkcdResponse{}, fmt.Errorf("unexpected status code: %d", resp.StatusCode)</span>
+        }
+
+        <span class="cov7" title="6">body, err := io.ReadAll(resp.Body)
+        if err != nil </span><span class="cov1" title="1">{
+                return xkcdResponse{}, fmt.Errorf("failed to read response body: %w", err)
+        }</span>
+
+        <span class="cov6" title="5">var xkcdResp xkcdResponse
+        if err = json.Unmarshal(body, &amp;xkcdResp); err != nil </span><span class="cov1" title="1">{
+                return xkcdResponse{}, fmt.Errorf("failed to parse JSON response: %w", err)
+        }</span>
+
+        <span class="cov6" title="4">return xkcdResp, nil</span>
+}
+
+func (c Client) Get(ctx context.Context, id int) (core.XKCDInfo, error) <span class="cov3" title="2">{
+        path := fmt.Sprintf("%d/%s", id, infoJSONEndpoint)
+
+        xkcdResp, err := c.fetchComic(ctx, path)
+        if err != nil </span><span class="cov1" title="1">{
+                return core.XKCDInfo{}, err
+        }</span>
+
+        <span class="cov1" title="1">return core.XKCDInfo{
+                ID:         xkcdResp.Num,
+                URL:        fmt.Sprintf("%s/%d", c.url, xkcdResp.Num),
+                Title:      xkcdResp.Title,
+                ImageURL:   xkcdResp.Img,
+                Alt:        xkcdResp.Alt,
+                SafeTitle:  xkcdResp.SafeTitle,
+                Transcript: xkcdResp.Transcript,
+                Date:       c.getDateFromXKCD(xkcdResp),
+        }, nil</span>
+}
+
+func (c Client) getDateFromXKCD(info xkcdResponse) *time.Time <span class="cov4" title="3">{
+        dateStr := fmt.Sprintf("%s-%s-%s", info.Year, info.Month, info.Day)
+        date, err := time.Parse(dateLayout, dateStr)
+        if err != nil </span><span class="cov1" title="1">{
+                c.log.Error("failed to parse comic date", "error", err, "date", dateStr)
+                return nil
+        }</span>
+
+        <span class="cov3" title="2">return &amp;date</span>
+}
+
+func (c Client) LastID(ctx context.Context) (int, error) <span class="cov3" title="2">{
+        xkcdResp, err := c.fetchComic(ctx, infoJSONEndpoint)
+        if err != nil </span><span class="cov1" title="1">{
+                return 0, err
+        }</span>
+
+        <span class="cov1" title="1">return xkcdResp.Num, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file39" style="display: none">package config
+
+import (
+        "log"
+        "time"
+
+        "github.com/ilyakaznacheev/cleanenv"
+)
+
+type XKCD struct {
+        URL         string        `yaml:"url" env:"XKCD_URL" env-default:"xkcd.com"`
+        Concurrency int           `yaml:"concurrency" env:"XKCD_CONCURRENCY" env-default:"1"`
+        Timeout     time.Duration `yaml:"timeout" env:"XKCD_TIMEOUT" env-default:"10s"`
+        CheckPeriod time.Duration `yaml:"check_period" env:"XKCD_CHECK_PERIOD" env-default:"1h"`
+}
+
+type Config struct {
+        LogLevel      string `yaml:"log_level" env:"LOG_LEVEL" env-default:"DEBUG"`
+        Address       string `yaml:"update_address" env:"UPDATE_ADDRESS" env-default:":28082"`
+        XKCD          XKCD   `yaml:"xkcd"`
+        DBAddress     string `yaml:"db_address" env:"DB_ADDRESS" env-default:"postgres://postgres:password@postgres:5432/postgres"`
+        WordsAddress  string `yaml:"words_address" env:"WORDS_ADDRESS" env-default:"words:28081"`
+        BrokerAddress string `yaml:"broker_address" env:"BROKER_ADDRESS" env-default:"nats://nats:4222"`
+}
+
+func MustLoad(configPath string) Config <span class="cov0" title="0">{
+        var cfg Config
+
+        if configPath != "" </span><span class="cov0" title="0">{
+                if err := cleanenv.ReadConfig(configPath, &amp;cfg); err != nil </span><span class="cov0" title="0">{
+                        log.Fatalf("cannot read config %q: %s", configPath, err)
+                }</span>
+                <span class="cov0" title="0">return cfg</span>
+        }
+
+        <span class="cov0" title="0">if err := cleanenv.ReadEnv(&amp;cfg); err != nil </span><span class="cov0" title="0">{
+                log.Fatalf("error reading environment variables: %v", err)
+        }</span>
+        <span class="cov0" title="0">return cfg</span>
+}
+</pre>
+		
+		<pre class="file" id="file40" style="display: none">// Code generated by MockGen. DO NOT EDIT.
+// Source: github.com/exerayy/xkcd-comics-search/search-services/update/core (interfaces: Updater,EventPublisher,DB,XKCD,Words)
+
+// Package core is a generated GoMock package.
+package core
+
+import (
+        context "context"
+        reflect "reflect"
+
+        gomock "github.com/golang/mock/gomock"
+)
+
+// MockUpdater is a mock of Updater interface.
+type MockUpdater struct {
+        ctrl     *gomock.Controller
+        recorder *MockUpdaterMockRecorder
+}
+
+// MockUpdaterMockRecorder is the mock recorder for MockUpdater.
+type MockUpdaterMockRecorder struct {
+        mock *MockUpdater
+}
+
+// NewMockUpdater creates a new mock instance.
+func NewMockUpdater(ctrl *gomock.Controller) *MockUpdater <span class="cov0" title="0">{
+        mock := &amp;MockUpdater{ctrl: ctrl}
+        mock.recorder = &amp;MockUpdaterMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockUpdater) EXPECT() *MockUpdaterMockRecorder <span class="cov0" title="0">{
+        return m.recorder
+}</span>
+
+// Drop mocks base method.
+func (m *MockUpdater) Drop(arg0 context.Context) error <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Drop", arg0)
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// Drop indicates an expected call of Drop.
+func (mr *MockUpdaterMockRecorder) Drop(arg0 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Drop", reflect.TypeOf((*MockUpdater)(nil).Drop), arg0)
+}</span>
+
+// Stats mocks base method.
+func (m *MockUpdater) Stats(arg0 context.Context) (ServiceStats, error) <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Stats", arg0)
+        ret0, _ := ret[0].(ServiceStats)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Stats indicates an expected call of Stats.
+func (mr *MockUpdaterMockRecorder) Stats(arg0 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Stats", reflect.TypeOf((*MockUpdater)(nil).Stats), arg0)
+}</span>
+
+// Status mocks base method.
+func (m *MockUpdater) Status(arg0 context.Context) ServiceStatus <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Status", arg0)
+        ret0, _ := ret[0].(ServiceStatus)
+        return ret0
+}</span>
+
+// Status indicates an expected call of Status.
+func (mr *MockUpdaterMockRecorder) Status(arg0 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Status", reflect.TypeOf((*MockUpdater)(nil).Status), arg0)
+}</span>
+
+// Update mocks base method.
+func (m *MockUpdater) Update(arg0 context.Context) error <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Update", arg0)
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// Update indicates an expected call of Update.
+func (mr *MockUpdaterMockRecorder) Update(arg0 interface{}) *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Update", reflect.TypeOf((*MockUpdater)(nil).Update), arg0)
+}</span>
+
+// MockEventPublisher is a mock of EventPublisher interface.
+type MockEventPublisher struct {
+        ctrl     *gomock.Controller
+        recorder *MockEventPublisherMockRecorder
+}
+
+// MockEventPublisherMockRecorder is the mock recorder for MockEventPublisher.
+type MockEventPublisherMockRecorder struct {
+        mock *MockEventPublisher
+}
+
+// NewMockEventPublisher creates a new mock instance.
+func NewMockEventPublisher(ctrl *gomock.Controller) *MockEventPublisher <span class="cov10" title="22">{
+        mock := &amp;MockEventPublisher{ctrl: ctrl}
+        mock.recorder = &amp;MockEventPublisherMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockEventPublisher) EXPECT() *MockEventPublisherMockRecorder <span class="cov5" title="5">{
+        return m.recorder
+}</span>
+
+// Close mocks base method.
+func (m *MockEventPublisher) Close() <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        m.ctrl.Call(m, "Close")
+}</span>
+
+// Close indicates an expected call of Close.
+func (mr *MockEventPublisherMockRecorder) Close() *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Close", reflect.TypeOf((*MockEventPublisher)(nil).Close))
+}</span>
+
+// Flush mocks base method.
+func (m *MockEventPublisher) Flush() error <span class="cov0" title="0">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Flush")
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// Flush indicates an expected call of Flush.
+func (mr *MockEventPublisherMockRecorder) Flush() *gomock.Call <span class="cov0" title="0">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Flush", reflect.TypeOf((*MockEventPublisher)(nil).Flush))
+}</span>
+
+// PublishResetEvent mocks base method.
+func (m *MockEventPublisher) PublishResetEvent() error <span class="cov3" title="2">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "PublishResetEvent")
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// PublishResetEvent indicates an expected call of PublishResetEvent.
+func (mr *MockEventPublisherMockRecorder) PublishResetEvent() *gomock.Call <span class="cov3" title="2">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "PublishResetEvent", reflect.TypeOf((*MockEventPublisher)(nil).PublishResetEvent))
+}</span>
+
+// PublishUpdatedEvent mocks base method.
+func (m *MockEventPublisher) PublishUpdatedEvent() error <span class="cov4" title="3">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "PublishUpdatedEvent")
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// PublishUpdatedEvent indicates an expected call of PublishUpdatedEvent.
+func (mr *MockEventPublisherMockRecorder) PublishUpdatedEvent() *gomock.Call <span class="cov4" title="3">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "PublishUpdatedEvent", reflect.TypeOf((*MockEventPublisher)(nil).PublishUpdatedEvent))
+}</span>
+
+// MockDB is a mock of DB interface.
+type MockDB struct {
+        ctrl     *gomock.Controller
+        recorder *MockDBMockRecorder
+}
+
+// MockDBMockRecorder is the mock recorder for MockDB.
+type MockDBMockRecorder struct {
+        mock *MockDB
+}
+
+// NewMockDB creates a new mock instance.
+func NewMockDB(ctrl *gomock.Controller) *MockDB <span class="cov10" title="22">{
+        mock := &amp;MockDB{ctrl: ctrl}
+        mock.recorder = &amp;MockDBMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockDB) EXPECT() *MockDBMockRecorder <span class="cov9" title="21">{
+        return m.recorder
+}</span>
+
+// Drop mocks base method.
+func (m *MockDB) Drop(arg0 context.Context) error <span class="cov4" title="3">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Drop", arg0)
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// Drop indicates an expected call of Drop.
+func (mr *MockDBMockRecorder) Drop(arg0 interface{}) *gomock.Call <span class="cov4" title="3">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Drop", reflect.TypeOf((*MockDB)(nil).Drop), arg0)
+}</span>
+
+// IDsSorted mocks base method.
+func (m *MockDB) IDsSorted(arg0 context.Context) ([]int, error) <span class="cov7" title="9">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "IDsSorted", arg0)
+        ret0, _ := ret[0].([]int)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// IDsSorted indicates an expected call of IDsSorted.
+func (mr *MockDBMockRecorder) IDsSorted(arg0 interface{}) *gomock.Call <span class="cov7" title="9">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "IDsSorted", reflect.TypeOf((*MockDB)(nil).IDsSorted), arg0)
+}</span>
+
+// Save mocks base method.
+func (m *MockDB) Save(arg0 context.Context, arg1 Comics) error <span class="cov7" title="8">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Save", arg0, arg1)
+        ret0, _ := ret[0].(error)
+        return ret0
+}</span>
+
+// Save indicates an expected call of Save.
+func (mr *MockDBMockRecorder) Save(arg0, arg1 interface{}) *gomock.Call <span class="cov6" title="7">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Save", reflect.TypeOf((*MockDB)(nil).Save), arg0, arg1)
+}</span>
+
+// Stats mocks base method.
+func (m *MockDB) Stats(arg0 context.Context) (DBStats, error) <span class="cov3" title="2">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Stats", arg0)
+        ret0, _ := ret[0].(DBStats)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Stats indicates an expected call of Stats.
+func (mr *MockDBMockRecorder) Stats(arg0 interface{}) *gomock.Call <span class="cov3" title="2">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Stats", reflect.TypeOf((*MockDB)(nil).Stats), arg0)
+}</span>
+
+// MockXKCD is a mock of XKCD interface.
+type MockXKCD struct {
+        ctrl     *gomock.Controller
+        recorder *MockXKCDMockRecorder
+}
+
+// MockXKCDMockRecorder is the mock recorder for MockXKCD.
+type MockXKCDMockRecorder struct {
+        mock *MockXKCD
+}
+
+// NewMockXKCD creates a new mock instance.
+func NewMockXKCD(ctrl *gomock.Controller) *MockXKCD <span class="cov10" title="22">{
+        mock := &amp;MockXKCD{ctrl: ctrl}
+        mock.recorder = &amp;MockXKCDMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockXKCD) EXPECT() *MockXKCDMockRecorder <span class="cov10" title="22">{
+        return m.recorder
+}</span>
+
+// Get mocks base method.
+func (m *MockXKCD) Get(arg0 context.Context, arg1 int) (XKCDInfo, error) <span class="cov7" title="8">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Get", arg0, arg1)
+        ret0, _ := ret[0].(XKCDInfo)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Get indicates an expected call of Get.
+func (mr *MockXKCDMockRecorder) Get(arg0, arg1 interface{}) *gomock.Call <span class="cov7" title="9">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Get", reflect.TypeOf((*MockXKCD)(nil).Get), arg0, arg1)
+}</span>
+
+// LastID mocks base method.
+func (m *MockXKCD) LastID(arg0 context.Context) (int, error) <span class="cov8" title="13">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "LastID", arg0)
+        ret0, _ := ret[0].(int)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// LastID indicates an expected call of LastID.
+func (mr *MockXKCDMockRecorder) LastID(arg0 interface{}) *gomock.Call <span class="cov8" title="13">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "LastID", reflect.TypeOf((*MockXKCD)(nil).LastID), arg0)
+}</span>
+
+// MockWords is a mock of Words interface.
+type MockWords struct {
+        ctrl     *gomock.Controller
+        recorder *MockWordsMockRecorder
+}
+
+// MockWordsMockRecorder is the mock recorder for MockWords.
+type MockWordsMockRecorder struct {
+        mock *MockWords
+}
+
+// NewMockWords creates a new mock instance.
+func NewMockWords(ctrl *gomock.Controller) *MockWords <span class="cov10" title="22">{
+        mock := &amp;MockWords{ctrl: ctrl}
+        mock.recorder = &amp;MockWordsMockRecorder{mock}
+        return mock
+}</span>
+
+// EXPECT returns an object that allows the caller to indicate expected use.
+func (m *MockWords) EXPECT() *MockWordsMockRecorder <span class="cov5" title="4">{
+        return m.recorder
+}</span>
+
+// Norm mocks base method.
+func (m *MockWords) Norm(arg0 context.Context, arg1 string) ([]string, error) <span class="cov5" title="5">{
+        m.ctrl.T.Helper()
+        ret := m.ctrl.Call(m, "Norm", arg0, arg1)
+        ret0, _ := ret[0].([]string)
+        ret1, _ := ret[1].(error)
+        return ret0, ret1
+}</span>
+
+// Norm indicates an expected call of Norm.
+func (mr *MockWordsMockRecorder) Norm(arg0, arg1 interface{}) *gomock.Call <span class="cov5" title="4">{
+        mr.mock.ctrl.T.Helper()
+        return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Norm", reflect.TypeOf((*MockWords)(nil).Norm), arg0, arg1)
+}</span>
+</pre>
+		
+		<pre class="file" id="file41" style="display: none">package core
+
+import (
+        "context"
+        "errors"
+        "fmt"
+        "log/slog"
+        "sync"
+        "sync/atomic"
+)
+
+type Service struct {
+        log         *slog.Logger
+        db          DB
+        xkcd        XKCD
+        words       Words
+        publisher   EventPublisher
+        concurrency int
+        isUpdating  atomic.Bool
+}
+
+func NewService(
+        log *slog.Logger, db DB, xkcd XKCD, words Words, publisher EventPublisher, concurrency int,
+) (*Service, error) <span class="cov8" title="23">{
+        if concurrency &lt; 1 </span><span class="cov1" title="1">{
+                return nil, fmt.Errorf("wrong concurrency specified: %d", concurrency)
+        }</span>
+        <span class="cov8" title="22">return &amp;Service{
+                log:         log,
+                db:          db,
+                xkcd:        xkcd,
+                words:       words,
+                publisher:   publisher,
+                concurrency: concurrency,
+        }, nil</span>
+}
+
+func (s *Service) Update(ctx context.Context) (err error) <span class="cov6" title="11">{
+        if !s.isUpdating.CompareAndSwap(false, true) </span><span class="cov1" title="1">{
+                return ErrAlreadyExists
+        }</span>
+        <span class="cov6" title="10">defer s.isUpdating.Store(false)
+
+        s.log.Info("starting update process")
+
+        lastID, existingIDs, err := s.getUpdateData(ctx)
+        if err != nil </span><span class="cov2" title="2">{
+                return err
+        }</span>
+
+        <span class="cov6" title="8">comicIDs := getChanMissingIDs(lastID, existingIDs)
+
+        s.log.Info("fetching new comics", "count", len(comicIDs))
+
+        var wg sync.WaitGroup
+        errChan := make(chan error, len(comicIDs))
+        var isComicAdded atomic.Bool
+
+        for i := 0; i &lt; s.concurrency; i++ </span><span class="cov6" title="9">{
+                wg.Go(func() </span><span class="cov6" title="9">{
+                        for id := range comicIDs </span><span class="cov6" title="8">{
+                                select </span>{
+                                case &lt;-ctx.Done():<span class="cov1" title="1">
+                                        s.log.Info("context cancelled", "worker", i)
+                                        return</span>
+                                default:<span class="cov5" title="7">
+                                        s.log.Debug("processing comic", "worker", i, "id", id)
+                                        if err := s.processComic(ctx, id); err != nil </span><span class="cov3" title="3">{
+                                                s.log.Error("failed to process comic", "worker", i, "id", id, "error", err)
+                                                if !errors.Is(err, ErrNotFound) </span><span class="cov3" title="3">{
+                                                        errChan &lt;- fmt.Errorf("failed to process comic %d: %w", id, err)
+                                                }</span>
+                                                <span class="cov3" title="3">continue</span>
+                                        }
+                                        <span class="cov4" title="4">isComicAdded.Store(true)</span>
+                                }
+                        }
+                })
+        }
+
+        <span class="cov6" title="8">wg.Wait()
+        close(errChan)
+
+        if isComicAdded.Load() </span><span class="cov3" title="3">{
+                err = s.publisher.PublishUpdatedEvent()
+                if err != nil </span><span class="cov1" title="1">{
+                        s.log.Error("failed to publish updated event", "error", err)
+                }</span>
+        }
+
+        <span class="cov6" title="8">errs := make([]error, 0, len(errChan))
+        for err := range errChan </span><span class="cov3" title="3">{
+                errs = append(errs, err)
+        }</span>
+
+        <span class="cov6" title="8">if len(errs) &gt; 0 </span><span class="cov3" title="3">{
+                s.log.Error("update completed with errors", "error_count", len(errs))
+                return fmt.Errorf("update completed with %d errors: %w", len(errs), errors.Join(errs...))
+        }</span>
+
+        <span class="cov5" title="5">s.log.Info("update completed successfully")
+        return nil</span>
+}
+
+func (s *Service) getUpdateData(ctx context.Context) (int, []int, error) <span class="cov6" title="10">{
+        lastID, err := s.xkcd.LastID(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to get last comic ID", "error", err)
+                return 0, nil, fmt.Errorf("failed to get last comic ID: %w", err)
+        }</span>
+
+        <span class="cov6" title="9">existingIDs, err := s.db.IDsSorted(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to get existing IDs", "error", err)
+                return 0, nil, fmt.Errorf("failed to get existing IDs: %w", err)
+        }</span>
+
+        <span class="cov6" title="8">return lastID, existingIDs, nil</span>
+}
+
+func getChanMissingIDs(lastID int, existingIDs []int) chan int <span class="cov6" title="11">{
+        idsToFetch := make([]int, 0, lastID-len(existingIDs))
+        existingIdx := 0
+
+        for id := 1; id &lt;= lastID; id++ </span><span class="cov10" title="37">{
+                if existingIdx &lt; len(existingIDs) &amp;&amp; existingIDs[existingIdx] == id </span><span class="cov7" title="15">{
+                        existingIdx++
+                        continue</span>
+                }
+                <span class="cov8" title="22">idsToFetch = append(idsToFetch, id)</span>
+        }
+
+        <span class="cov6" title="11">comicIDs := make(chan int, len(idsToFetch))
+        for _, id := range idsToFetch </span><span class="cov8" title="22">{
+                comicIDs &lt;- id
+        }</span>
+        <span class="cov6" title="11">close(comicIDs)
+
+        return comicIDs</span>
+}
+
+func (s *Service) processComic(ctx context.Context, id int) error <span class="cov6" title="8">{
+        info, err := s.xkcd.Get(ctx, id)
+        if err != nil </span><span class="cov3" title="3">{
+                if errors.Is(err, ErrNotFound) </span><span class="cov2" title="2">{
+                        s.log.Error("comic info not found (comic added to db with status_ok = false)", "error", err)
+                        if err = s.saveComicNotFound(ctx, id); err != nil </span><span class="cov1" title="1">{
+                                return err
+                        }</span>
+                        <span class="cov1" title="1">return nil</span>
+                }
+                <span class="cov1" title="1">s.log.Error("failed to get comic info", "error", err, "id", id)
+                return fmt.Errorf("failed to get comic info: %w", err)</span>
+        }
+
+        <span class="cov5" title="5">textToProcess := fmt.Sprintf("%s %s %s %s", info.Title, info.Alt, info.Transcript, info.SafeTitle)
+
+        words, err := s.words.Norm(ctx, textToProcess)
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to normalize words", "error", err)
+                return fmt.Errorf("failed to normalize words: %w", err)
+        }</span>
+
+        <span class="cov4" title="4">if err = s.saveComic(ctx, info, words); err != nil </span><span class="cov1" title="1">{
+                return err
+        }</span>
+
+        <span class="cov3" title="3">return nil</span>
+}
+
+func (s *Service) saveComic(ctx context.Context, info XKCDInfo, words []string) error <span class="cov5" title="5">{
+        comic := Comics{
+                ID:       info.ID,
+                URL:      &amp;info.URL,
+                Words:    words,
+                ImageURL: &amp;info.ImageURL,
+                Date:     info.Date,
+                StatusOK: true,
+        }
+
+        if err := s.db.Save(ctx, comic); err != nil </span><span class="cov2" title="2">{
+                s.log.Error("failed to save comic to database", "error", err)
+                return fmt.Errorf("failed to save comic to database: %w", err)
+        }</span>
+
+        <span class="cov3" title="3">return nil</span>
+}
+
+func (s *Service) saveComicNotFound(ctx context.Context, id int) error <span class="cov3" title="3">{
+        comic := Comics{
+                ID:       id,
+                StatusOK: false,
+        }
+
+        if err := s.db.Save(ctx, comic); err != nil </span><span class="cov2" title="2">{
+                s.log.Error("failed to save comic to database", "error", err)
+                return fmt.Errorf("failed to save comic to database: %w", err)
+        }</span>
+
+        <span class="cov1" title="1">return nil</span>
+}
+
+func (s *Service) Stats(ctx context.Context) (ServiceStats, error) <span class="cov3" title="3">{
+        comicsTotal, err := s.xkcd.LastID(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                return ServiceStats{}, err
+        }</span>
+
+        <span class="cov2" title="2">dbStats, err := s.db.Stats(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                return ServiceStats{}, err
+        }</span>
+
+        <span class="cov1" title="1">stats := ServiceStats{
+                DBStats: DBStats{
+                        WordsTotal:    dbStats.WordsTotal,
+                        WordsUnique:   dbStats.WordsUnique,
+                        ComicsFetched: dbStats.ComicsFetched,
+                },
+                ComicsTotal: comicsTotal,
+        }
+
+        return stats, nil</span>
+}
+
+func (s *Service) Status(ctx context.Context) ServiceStatus <span class="cov2" title="2">{
+        if s.isUpdating.Load() </span><span class="cov1" title="1">{
+                return StatusRunning
+        }</span>
+        <span class="cov1" title="1">return StatusIdle</span>
+}
+
+func (s *Service) Drop(ctx context.Context) error <span class="cov3" title="3">{
+        err := s.db.Drop(ctx)
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to drop db", "error", err)
+                return fmt.Errorf("failed to drop db: %w", err)
+        }</span>
+
+        <span class="cov2" title="2">err = s.publisher.PublishResetEvent()
+        if err != nil </span><span class="cov1" title="1">{
+                s.log.Error("failed to publish reset event", "error", err)
+        }</span>
+        <span class="cov2" title="2">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file42" style="display: none">package config
+
+import (
+        "log"
+
+        "github.com/ilyakaznacheev/cleanenv"
+)
+
+type Config struct {
+        Address string `yaml:"words_address" env:"WORDS_ADDRESS" env-default:":28081"`
+}
+
+func MustLoad(configPath string) Config <span class="cov0" title="0">{
+        var cfg Config
+
+        if configPath != "" </span><span class="cov0" title="0">{
+                if err := cleanenv.ReadConfig(configPath, &amp;cfg); err != nil </span><span class="cov0" title="0">{
+                        log.Fatalf("cannot read config %q: %s", configPath, err)
+                }</span>
+                <span class="cov0" title="0">return cfg</span>
+        }
+
+        <span class="cov0" title="0">if err := cleanenv.ReadEnv(&amp;cfg); err != nil </span><span class="cov0" title="0">{
+                log.Fatalf("error reading environment variables: %v", err)
+        }</span>
+        <span class="cov0" title="0">return cfg</span>
+}
+</pre>
+		
+		<pre class="file" id="file43" style="display: none">package grpc
+
+import (
+        "context"
+
+        "google.golang.org/protobuf/types/known/emptypb"
+        wordspb "github.com/exerayy/xkcd-comics-search/search-services/proto/words"
+        "github.com/exerayy/xkcd-comics-search/search-services/words/words"
+)
+
+type Server struct {
+        wordspb.UnimplementedWordsServer
+}
+
+func (s *Server) Ping(_ context.Context, in *emptypb.Empty) (*emptypb.Empty, error) <span class="cov1" title="1">{
+        return &amp;emptypb.Empty{}, nil
+}</span>
+
+func (s *Server) Norm(ctx context.Context, in *wordspb.WordsRequest) (*wordspb.WordsReply, error) <span class="cov10" title="3">{
+        phrase := in.GetPhrase()
+        if phrase == "" </span><span class="cov1" title="1">{
+                return &amp;wordspb.WordsReply{}, nil
+        }</span>
+
+        <span class="cov6" title="2">result, err := words.Norm(ctx, phrase)
+        if err != nil </span><span class="cov1" title="1">{
+                return nil, err
+        }</span>
+
+        <span class="cov1" title="1">return &amp;wordspb.WordsReply{
+                Words: result,
+        }, nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file44" style="display: none">package words
+
+import (
+        "context"
+        "strings"
+        "unicode"
+
+        "github.com/kljensen/snowball/english"
+)
+
+func Norm(ctx context.Context, phrase string) ([]string, error) <span class="cov4" title="6">{
+        phrase = strings.ToLower(phrase)
+
+        words := strings.FieldsFunc(phrase, func(r rune) bool </span><span class="cov10" title="81">{
+                return !unicode.IsLetter(r) &amp;&amp; !unicode.IsDigit(r)
+        }</span>)
+
+        <span class="cov4" title="6">lenWords := len(words)
+        result := make([]string, 0, lenWords)
+        seenWords := make(map[string]struct{}, lenWords)
+
+        for _, w := range words </span><span class="cov6" title="12">{
+                select </span>{
+                case &lt;-ctx.Done():<span class="cov1" title="1">
+                        return nil, ctx.Err()</span>
+                default:<span class="cov5" title="11"></span>
+                }
+
+                <span class="cov5" title="11">if english.IsStopWord(w) </span><span class="cov4" title="5">{
+                        continue</span>
+                }
+
+                <span class="cov4" title="6">normWord := english.Stem(w, false)
+
+                _, exist := seenWords[normWord]
+                if exist </span><span class="cov3" title="3">{
+                        continue</span>
+                }
+
+                <span class="cov3" title="3">seenWords[normWord] = struct{}{}
+                result = append(result, normWord)</span>
+        }
+
+        <span class="cov4" title="5">return result, nil</span>
+}
+</pre>
+		
+		</div>
+	</body>
+	<script>
+	(function() {
+		var files = document.getElementById('files');
+		var visible;
+		files.addEventListener('change', onChange, false);
+		function select(part) {
+			if (visible)
+				visible.style.display = 'none';
+			visible = document.getElementById(part);
+			if (!visible)
+				return;
+			files.value = part;
+			visible.style.display = 'block';
+			location.hash = part;
+		}
+		function onChange() {
+			select(files.value);
+			window.scrollTo(0, 0);
+		}
+		if (location.hash != "") {
+			select(location.hash.substr(1));
+		}
+		if (!visible) {
+			select("file0");
+		}
+	})();
+	</script>
+</html>

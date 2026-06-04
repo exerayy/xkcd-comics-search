@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+package auth;
+
+import "google/protobuf/empty.proto";
+
+option go_package = "github.com/exerayy/xkcd-comics-search/search-services/proto/auth";
+
+message LoginRequest {
+  string name = 1;
+  string password = 2;
+}
+
+message LoginResponse {
+  string token = 1;
+}
+
+message VerifyRequest {
+  string token = 1;
+  string required_role = 2;
+}
+
+message VerifyResponse {
+  string user_name = 2;
+  string user_role = 3;
+}
+
+message RegisterRequest {
+  string name = 1;
+  string password = 2;
+  string role = 3;
+}
+
+service AuthService {
+  rpc Ping(google.protobuf.Empty) returns (google.protobuf.Empty) {}
+
+  rpc Login(LoginRequest) returns (LoginResponse) {}
+
+  rpc Verify(VerifyRequest) returns (VerifyResponse) {}
+
+  rpc Register(RegisterRequest) returns (google.protobuf.Empty) {}
+}

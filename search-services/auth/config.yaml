@@ -1,0 +1,7 @@
+log_level: DEBUG
+auth_address: :28084
+db_address: postgres://postgres:password@postgres:5432/postgres
+token_ttl: 1m
+
+
+

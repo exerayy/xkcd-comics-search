@@ -1,0 +1,6 @@
+log_level: DEBUG
+search_address: :28083
+words_address: localhost:28081
+db_address: postgres://postgres:password@postgres:5432/postgres
+index_ttl: 20s
+broker_address: nats://nats:4222

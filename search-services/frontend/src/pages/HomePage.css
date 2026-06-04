@@ -1,0 +1,116 @@
+.home-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.hero-btn {
+    padding: 0.75rem 2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-2px);
+}
+
+.hero-btn.primary {
+    background: white;
+    color: #667eea;
+}
+
+.hero-btn.secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.services-status {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.services-status h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.status-grid {
+    margin: 1rem 0;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.status-dot.ok {
+    background: #2ecc71;
+}
+
+.status-dot.unavailable {
+    background: #e74c3c;
+}
+
+.service-name {
+    flex: 1;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+.service-status {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+}
+
+.service-status:contains('ok') {
+    background: #d4edda;
+    color: #155724;
+}
+
+.service-status:contains('unavailable') {
+    background: #f8d7da;
+    color: #721c24;
+}
